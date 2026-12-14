@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kirundi Sounds Chart</title>
+  <style>
+    /* A printable chart, made from app/letters.js so it always matches the app. One page per part. */
+    :root { --ink: #121a2b; --muted: #55607a; --line: #d5dcea; --blue: #17803a; --stone: #ce1126; --paper: #ffffff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 900px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { font-size: 1.6rem; margin: 0 0 4px; }
+    .sub { color: var(--muted); margin: 0 0 20px; }
+    h2 { font-size: 1.15rem; margin: 28px 0 10px; border-bottom: 2px solid var(--blue); padding-bottom: 4px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .cell { border: 1px solid var(--line); border-radius: 10px; padding: 10px 10px 8px; text-align: center; break-inside: avoid; }
+    .glyph { font-family: system-ui, sans-serif; font-size: 3rem; line-height: 1.1; font-weight: 700; }
+    .nasal .glyph { color: var(--stone); }
+    .vowel .glyph { color: var(--blue); }
+    .ending .glyph { color: var(--stone); }
+    .name { font-weight: 600; margin-top: 2px; }
+    .sound { color: var(--muted); font-size: .85rem; }
+    .ex { font-size: .85rem; margin-top: 4px; }
+    .ex span[lang] { font-weight: 600; }
+    .tip { color: var(--muted); font-size: .85rem; margin: 6px 0 0; }
+    .print { font: inherit; border: 1px solid var(--blue); color: var(--blue); background: none; border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+    footer { color: var(--muted); font-size: .8rem; margin-top: 32px; }
+    @media print {
+      main { padding: 0; max-width: none; }
+      .print, .back { display: none; }
+      h2 { break-after: avoid; }
+      section { break-before: page; }
+      section:first-of-type { break-before: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="back"><a href="../">← Back to the app</a></p>
+    <h1>Kirundi: how the letters sound</h1>
+    <p class="sub">How Kirundi says the letters: each spelling with its sound, a key word and its pronunciation, and another example. Vowels in green, m and n sounds in red. <button class="print" onclick="print()">Print</button></p>
+    <div id="chart"></div>
+    <footer>Learn Kirundi by Ear · CC BY-SA 4.0</footer>
+  </main>
+  <script src="../app/lang.js"></script>
+  <script src="../app/letters.js"></script>
+  <script>
+    const parts = [
+      { title: 'Vowels', keys: /^vowels$/, tip: 'Five vowels, always pure and always said: a as in father, e as in bed, i as in ski, o as in more, u as in rule. No vowel is silent, not even at the end of a word.' },
+      { title: 'Letters that sound different', keys: /^consonants-/, tip: 'c is ch, j is like the s in measure, ny is one sound as in canyon, g is always hard. The r is a light tap, close to an l. Two consonants together are said together: bw, rw, ts, vy.' },
+      { title: 'Sounds that start with m or n', keys: /^nasals$/, tip: 'Many words start with mb, nd, ng, nz: hum the m or n into the next sound, as one beat: imboga is eem-BO-ga, ingoma is een-GO-ma.' },
+    ];
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const chart = document.getElementById('chart');
+    for (const part of parts) {
+      const sec = el('section');
+      sec.append(el('h2', null, part.title));
+      const grid = el('div', 'grid');
+      for (const g of window.LETTERS.groups.filter(g => part.keys.test(g.key))) {
+        for (const it of g.items) {
+          const c = el('div', 'cell ' + it.kind);
+          const glyph = el('div', 'glyph', it.th); glyph.lang = 'fr';
+          c.append(glyph, el('div', 'name', `${it.name} · ${it.rom}`), el('div', 'sound', it.sound + ('')));
+          if (it.example) {
+            const ex = el('div', 'ex');
+            const he = el('span', null, it.example.th); he.lang = 'fr';
+            ex.append(he, ` ${it.example.rom}, ${it.example.en}`);
+            c.append(ex);
+          }
+          grid.append(c);
+        }
+      }
+      sec.append(grid, el('p', 'tip', part.tip));
+      chart.append(sec);
+    }
+  </script>
+</body>
+</html>
