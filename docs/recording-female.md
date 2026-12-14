@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 713 recorded so far.
+For a woman: these are the forms a woman says. 0 of 582 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -8,908 +8,737 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 ## Unit 1 · Greetings
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `1f71e0f4ac` | bonjour | bohn-ZHOOR | hello, good morning |  |
-| `1bfbdf35b1` | salut | sa-LEW | hi (or bye), casual |  |
-| `5e8405ef78` | bonsoir | bohn-SWAR | good evening |  |
-| `706e1f353c` | bonne nuit | bun NWEE | good night |  |
-| `5edb9f3bef` | ça va? | sa va? | how are you? how is it going? |  |
-| `316423fbfa` | comment allez-vous? | ko-mahn ta-lay-VOO? | how are you? (polite) |  |
-| `cf721c98c1` | ça va bien, merci | sa va byan, mehr-SEE | I'm fine, thank you |  |
-| `48a65ff5dc` | et toi? | ay twa? | and you? |  |
-| `9f98291e44` | merci | mehr-SEE | thank you |  |
-| `e88b303ce5` | de rien | duh ryan | you're welcome |  |
-| `55a7fcd9a3` | s'il vous plaît | seel voo PLEH | please (polite) |  |
-| `00e1de3f52` | pardon | par-DOHN | sorry |  |
-| `f24d0288ee` | excusez-moi | ek-skew-zay-MWA | excuse me (polite) |  |
-| `521770a434` | comment tu t'appelles? | ko-MAHN tew ta-PEL? | what's your name? |  |
-| `2714fe4c8b` | enchantée | ahn-shahn-TAY | nice to meet you |  |
-| `ab0c3d405d` | bienvenu! | byan-vuh-NEW! | welcome! (to a man) |  |
-| `e4947540d5` | bienvenue! | byan-vuh-NEW! | welcome! (to a woman) |  |
-| `c52892095b` | au revoir | oh ruh-VWAR | goodbye |  |
-| `1b6c28ebfa` | à plus tard | a plew tar | see you later |  |
-| `47c4ae75d0` | salut! ça va? | sa-LEW! sa va? | conversation: Hi! How are you? |  |
-| `5ca30e2e7f` | ça va bien, merci. et toi? | sa va byan, mehr-SEE. ay twa? | conversation: Fine, thanks. And you? |  |
-| `273b5aa0ab` | ça va. comment tu t'appelles? | sa va. ko-MAHN tew ta-PEL? | conversation: Fine. What's your name? |  |
-| `48509f97ca` | je m'appelle… | zhuh ma-PEL… | conversation: My name is… (then say your name) |  |
-| `c79dac73b2` | enchantée! tu viens d'où? | ahn-shahn-TAY! tew vyan doo? | conversation: Nice to meet you! Where are you from? |  |
-| `9e0802f80c` | je viens des États-Unis. c'est ma première fois en France. | zhuh vyan day zay-ta-zew-NEE. say ma pruh-MYEHR fwa ahn frahns. | conversation: I'm from the United States. It's my first time in France. |  |
-| `399d020d1b` | vraiment? bienvenu! | vreh-MAHN? byan-vuh-NEW! | conversation: Really? Welcome! |  |
-| `b24e26c681` | merci! enchantée. | mehr-SEE! ahn-shahn-TAY. | conversation: Thank you! Nice to meet you. |  |
-| `06d251dece` | salut, à plus tard! | sa-LEW, a plew tar! | conversation: Bye, see you later! |  |
-| `94a9255076` | salut! | sa-LEW! | conversation: Bye! |  |
+| `b05c0d19df` | amahoro! | a-ma-ho-ro! | hello (peace!) |  |
+| `dab78527a1` | bwakeye | bwa-keh-yeh | good morning |  |
+| `426f401407` | bwakeye neza | bwa-keh-yeh neh-za | good morning (the answer) |  |
+| `eb7c8fc00c` | mwiriwe | mwee-ree-weh | good afternoon, good evening |  |
+| `48f051c0e6` | amakuru? | a-ma-koo-roo? | how are you? (what news?) |  |
+| `937c6cbb7a` | ni meza | nee meh-za | it's good; I'm fine |  |
+| `4320d0e1b5` | umeze gute? | oo-meh-zeh goo-teh? | how are you? |  |
+| `97a80554eb` | meze neza | meh-zeh neh-za | I'm fine |  |
+| `17baa4036a` | nawe? | na-weh? | and you? |  |
+| `314607c912` | urakoze | oo-ra-ko-zeh | thank you |  |
+| `6d892a049b` | murakoze cane | moo-ra-ko-zeh cha-neh | thank you very much (polite, or to several people) |  |
+| `95df5d1bd9` | cane | cha-neh | part of: thank you very much (polite, or to several people) |  |
+| `f3dea30297` | kaze! | ka-zeh! | welcome! |  |
+| `37bf5a1bf6` | murakaza neza! | moo-ra-ka-za neh-za! | welcome! (polite, or to several people) |  |
+| `2a3e1b26bc` | ijoro ryiza | ee-jo-ro ryee-za | good night |  |
+| `bb89160760` | gira amahoro | ghee-ra a-ma-ho-ro | goodbye (have peace) |  |
+| `9b8443f508` | turabonana | too-ra-bo-na-na | see you later |  |
+| `52cc805311` | bwakeye! | bwa-keh-yeh! | conversation: Good morning! |  |
+| `0b3e24d574` | bwakeye neza! | bwa-keh-yeh neh-za! | conversation: Good morning! (the answer) |  |
+| `0835fa6733` | ni meza, urakoze. nawe? | nee meh-za, oo-ra-ko-zeh. na-weh? | conversation: Fine, thank you. And you? |  |
+| `6b352dc614` | ni meza. witwa nde? | nee meh-za. wee-twa ndeh? | conversation: Fine. What's your name? |  |
+| `cfbf9d27a2` | nitwa… | nee-twa… | conversation: My name is… (then say your name) |  |
+| `90e03e2e3f` | kaze mu Burundi! | ka-zeh moo boo-roon-dee! | conversation: Welcome to Burundi! |  |
+| `8a0f519635` | murakoze cane! | moo-ra-ko-zeh cha-neh! | conversation: Thank you very much! |  |
+| `f2c2c786bc` | gira amahoro! | ghee-ra a-ma-ho-ro! | conversation: Goodbye! |  |
+| `b863ef91d8` | turabonana! | too-ra-bo-na-na! | conversation: See you! |  |
 
 ## Unit 2 · Getting by
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `5898fc8603` | oui | wee | yes |  |
-| `37031f99ac` | non | nohn | no |  |
-| `99e4062782` | je ne comprends pas | zhuh nuh kohn-PRAHN pa | I don't understand |  |
-| `c26be6c89a` | vous parlez anglais? | voo par-LAY zahn-GLEH? | do you speak English? (polite) |  |
-| `434978edda` | je parle un peu français | zhuh parl uhn puh frahn-SEH | I speak a little French |  |
-| `45e14e0221` | un peu français | uhn puh frahn-SEH | part of: I speak a little French |  |
-| `4d6c30d647` | plus lentement, s'il vous plaît | plew lahnt-MAHN, seel voo PLEH | slower, please |  |
-| `94dbdc26bd` | vous pouvez répéter? | voo poo-VAY ray-pay-TAY? | can you repeat? (polite) |  |
-| `702c079f57` | qu'est-ce que ça veut dire? | kes kuh sa vuh deer? | what does it mean? |  |
-| `9e24fb4877` | ça veut dire? | sa vuh deer? | part of: what does it mean? |  |
-| `f91ae9dc51` | comment on dit ça en français? | ko-mahn tohn dee sa ahn frahn-SEH? | how do you say it in French? |  |
-| `f3928aaca0` | en français? | ahn frahn-SEH? | part of: how do you say it in French? |  |
-| `cb8e66206b` | je ne sais pas | zhuh nuh seh pa | I don't know |  |
-| `8ca9661f3c` | d'accord | da-KOR | okay, agreed |  |
-| `b3d0d1e5a5` | comment? | ko-MAHN? | pardon? (what did you say?) |  |
-| `c2ee1fe1d8` | excusez-moi, il est quelle heure? | ek-skew-zay-MWA, ee leh ke LUHR? | conversation: Excuse me, what time is it? |  |
-| `c60fcee887` | comment? je ne comprends pas. | ko-MAHN? zhuh nuh kohn-PRAHN pa. | conversation: Pardon? I don't understand. |  |
-| `a1ec28b760` | ah, vous parlez anglais? | a, voo par-LAY zahn-GLEH? | conversation: Ah, do you speak English? |  |
-| `39f6d65052` | oui. je parle un peu français. | wee. zhuh parl uhn puh frahn-SEH. | conversation: Yes. I speak a little French. |  |
-| `fe36078603` | d'accord. il est quelle heure? | da-KOR. ee leh ke LUHR? | conversation: Okay. What time is it? |  |
-| `a84347858d` | plus lentement, s'il vous plaît. | plew lahnt-MAHN, seel voo PLEH. | conversation: Slower, please. |  |
-| `8a50377e42` | il est… quelle… heure? | ee leh… kel… UHR? | conversation: What… time… is it? |  |
-| `032d4eb729` | ah! il est deux heures. | a! ee leh duh ZUHR. | conversation: Ah! It's two o'clock. |  |
-| `cde5348c77` | merci beaucoup! | mehr-SEE boh-KOO! | conversation: Thank you very much! |  |
-| `97dfc510ec` | de rien. | duh ryan. | conversation: You're welcome. |  |
+| `c13571dbff` | ego | eh-go | yes |  |
+| `6fab18dadc` | oya | o-ya | no |  |
+| `4f0d2680f1` | ndakwinginze | nda-kween-gheen-zeh | please |  |
+| `6cb461ef74` | mbabarira | mba-ba-ree-ra | sorry, excuse me (forgive me) |  |
+| `a5fe5eae21` | ntaco | nta-cho | it's nothing, no problem |  |
+| `4e2e637d60` | sinumva | see-noom-va | I don't understand |  |
+| `af030fc852` | ndumva | ndoom-va | I understand |  |
+| `39bfa11d67` | sinzi | seen-zee | I don't know |  |
+| `f8abe06e8e` | vuga buhoro, ndakwinginze | voo-ga boo-ho-ro, nda-kween-gheen-zeh | speak slowly, please |  |
+| `478647b7b1` | subiramwo, ndakwinginze | soo-bee-ra-mwo, nda-kween-gheen-zeh | repeat, please |  |
+| `a828519a29` | uravuga icongereza? | oo-ra-voo-ga ee-chon-gheh-reh-za? | do you speak English? |  |
+| `43859311a4` | ndavuga ikirundi buhoro buhoro | nda-voo-ga ee-kee-roon-dee boo-ho-ro boo-ho-ro | I speak Kirundi a little |  |
+| `be1368597f` | ndiga ikirundi | ndee-ga ee-kee-roon-dee | I'm learning Kirundi |  |
+| `4be7c331be` | bivugwa gute mu kirundi? | bee-voo-gwa goo-teh moo kee-roon-dee? | how do you say it in Kirundi? |  |
+| `b06230654a` | iki ni iki? | ee-kee nee ee-kee? | what is this? |  |
+| `06390f96f2` | mwiriwe! ugiye he? | mwee-ree-weh! oo-ghee-yeh heh? | conversation: Good afternoon! Where are you going? |  |
+| `06a12e7744` | mbabarira, sinumva. | mba-ba-ree-ra, see-noom-va. | conversation: Sorry, I don't understand. |  |
+| `c6b0390e96` | ego. ndavuga ikirundi buhoro buhoro. | eh-go. nda-voo-ga ee-kee-roon-dee boo-ho-ro boo-ho-ro. | conversation: Yes. I speak Kirundi a little. |  |
+| `d516fe9b37` | ugiye he? | oo-ghee-yeh heh? | conversation: Where are you going? |  |
+| `f9d7931064` | vuga buhoro, ndakwinginze. | voo-ga boo-ho-ro, nda-kween-gheen-zeh. | conversation: Speak slowly, please. |  |
+| `66222dadfe` | ugiye… he? | oo-ghee-yeh… heh? | conversation: Where… are you going? |  |
+| `4b1019fd97` | ah! ngiye ku isoko. | ah! nghee-yeh koo ee-so-ko. | conversation: Ah! I'm going to the market. |  |
+| `02018a2706` | ni vyiza. urakoze. | nee vyee-za. oo-ra-ko-zeh. | conversation: Good. Thank you. |  |
+| `0f3b80972b` | ntaco. | nta-cho. | conversation: It's nothing. |  |
 
 ## Unit 3 · Numbers
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `dd3bc42b2c` | un | uhn | one |  |
-| `503c02f0c4` | deux | duh | two |  |
-| `dff3ee8d74` | trois | trwa | three |  |
-| `1f411ddac7` | quatre | katr | four |  |
-| `64a7f9da47` | cinq | sank | five |  |
-| `bec9703f7a` | six | sees | six |  |
-| `56b0df750d` | sept | set | seven |  |
-| `8b84f324b3` | huit | weet | eight |  |
-| `1371484d6f` | neuf | nuhf | nine |  |
-| `26ecab457b` | dix | dees | ten |  |
-| `ae2b1a2bbb` | vingt | van | twenty |  |
-| `5ff6ffc523` | cinquante | san-KAHNT | fifty |  |
-| `1962616571` | soixante-dix | swa-sahnt-DEES | seventy |  |
-| `4fd854aba6` | quatre-vingts | ka-truh-VAN | eighty |  |
-| `db9149cb38` | cent | sahn | a hundred |  |
-| `04b42bb342` | tu as quel âge? | tew a ke LAZH? | how old are you? |  |
-| `5a3610ce98` | j'ai trente ans | zhay trahn TAHN | I'm thirty |  |
-| `71357f091d` | c'est quoi ton numéro? | say kwa tohn new-may-ROH? | conversation: What's your number? |  |
-| `8f4e1880e8` | zéro six, vingt, cinquante, dix, quatre-vingts. | zay-ROH sees, van, san-KAHNT, dees, ka-truh-VAN. | conversation: Zero six, twenty, fifty, ten, eighty. |  |
-| `fe83f76e7b` | zéro six, vingt, cinquante… et après? | zay-ROH sees, van, san-KAHNT… ay a-PREH? | conversation: Zero six, twenty, fifty… and then? |  |
-| `edc951f58b` | dix, quatre-vingts. | dees, ka-truh-VAN. | conversation: Ten, eighty. |  |
-| `7d1ea8b821` | super. et tu as quel âge? | sew-PEHR. ay tew a ke LAZH? | conversation: Great. And how old are you? |  |
-| `ea4f06e9f0` | j'ai trente ans. et toi? | zhay trahn TAHN. ay twa? | conversation: I'm thirty. And you? |  |
-| `0f275e829d` | moi aussi! | mwa oh-SEE! | conversation: Me too! |  |
+| `6b6b3a0666` | rimwe | ree-mweh | one |  |
+| `b1ec8900c2` | kabiri | ka-bee-ree | two |  |
+| `8b8e1f7668` | gatatu | ga-ta-too | three |  |
+| `bdba1e91be` | kane | ka-neh | four |  |
+| `1996cbc710` | gatanu | ga-ta-noo | five |  |
+| `29bf797939` | gatandatu | ga-tan-da-too | six |  |
+| `7a1f233041` | indwi | een-dwee | seven |  |
+| `170ebe93ef` | umunani | oo-moo-na-nee | eight |  |
+| `87de4b1739` | icenda | ee-chen-da | nine |  |
+| `1dc118f670` | icumi | ee-choo-mee | ten |  |
+| `b1b924ac00` | cumi na rimwe | choo-mee na ree-mweh | eleven (ten and one) |  |
+| `1fcd911688` | mirongwibiri | mee-ron-gwee-bee-ree | twenty |  |
+| `c94a00ecc4` | ijana | ee-ja-na | one hundred |  |
+| `129a3d58b6` | igihumbi | ee-ghee-hoom-bee | one thousand |  |
+| `b4ee1f95f4` | abana babiri | a-ba-na ba-bee-ree | two children |  |
+| `64fc0a8047` | ufise imyaka ingahe? | oo-fee-seh ee-mya-ka een-ga-heh? | how old are you? |  |
+| `5cc40a458b` | mfise imyaka mirongwitatu | mfee-seh ee-mya-ka mee-ron-gwee-ta-too | I'm thirty |  |
+| `2435f7d3bf` | rimwe, kabiri, gatatu! | ree-mweh, ka-bee-ree, ga-ta-too! | conversation: One, two, three! |  |
+| `f688c0dd4e` | kane, gatanu, gatandatu! | ka-neh, ga-ta-noo, ga-tan-da-too! | conversation: Four, five, six! |  |
+| `3c8f5e98fa` | indwi, umunani, icenda… | een-dwee, oo-moo-na-nee, ee-chen-da… | conversation: Seven, eight, nine… |  |
+| `d8e18cd27f` | icumi! | ee-choo-mee! | conversation: Ten! |  |
+| `ff239839bc` | mfise imyaka mirongwitatu. nawe? | mfee-seh ee-mya-ka mee-ron-gwee-ta-too. na-weh? | conversation: I'm thirty. And you? |  |
+| `0b4cccb307` | mfise imyaka indwi! | mfee-seh ee-mya-ka een-dwee! | conversation: I'm seven! |  |
+| `dd636098b3` | ni vyiza cane! | nee vyee-za cha-neh! | conversation: Very good! |  |
 
 ## Unit 4 · Money
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `082256e365` | c'est combien? | say kohn-BYAN? | how much is it? |  |
-| `0fa05b7acf` | ça fait combien? | sa feh kohn-BYAN? | how much does that come to? |  |
-| `9d98b682c5` | ça fait dix euros | sa feh dee zuh-ROH | that's ten euros |  |
-| `53878b8f62` | c'est cher | say shehr | it's expensive |  |
-| `dc5849c46d` | c'est trop cher | say troh shehr | it's too expensive |  |
-| `4e5a30ef6f` | je peux payer par carte? | zhuh puh peh-YAY par kart? | can I pay by card? |  |
-| `74291637c0` | par carte? | par kart? | part of: can I pay by card? |  |
-| `eabb56db89` | seulement en espèces | suhl-MAHN ahn neh-SPES | cash only |  |
-| `20ce0fb679` | l'addition, s'il vous plaît | la-dee-SYOHN, seel voo PLEH | the check, please |  |
-| `5a37092ca7` | un reçu | uhn ruh-SEW | a receipt |  |
-| `22bb01a537` | il y a un distributeur près d'ici? | eel ee a uhn dee-stree-bew-TUHR preh dee-SEE? | is there an ATM nearby? |  |
-| `7427f075da` | près d'ici? | preh dee-SEE? | part of: is there an ATM nearby? |  |
-| `4fa9cd47bb` | vous avez de la monnaie? | voo za-VAY duh la mo-NEH? | do you have change? (polite) |  |
-| `7aa7255175` | gardez la monnaie | gar-DAY la mo-NEH | keep the change |  |
-| `66dc0e2514` | bonjour! c'est combien? | bohn-ZHOOR! say kohn-BYAN? | conversation: Hello! How much is it? |  |
-| `efa3e1adf2` | trente euros. | trahn tuh-ROH. | conversation: Thirty euros. |  |
-| `6c0bf92fdc` | oh là là, c'est trop cher! | oh la LA, say troh shehr! | conversation: Oh dear, that's too expensive! |  |
-| `39bc6070b1` | d'accord: vingt-cinq euros. | da-KOR: van-SAN kuh-ROH. | conversation: Okay: twenty-five euros. |  |
-| `b14c9085c2` | je le prends. je peux payer par carte? | zhuh luh prahn. zhuh puh peh-YAY par kart? | conversation: I'll take it. Can I pay by card? |  |
-| `b83a1f9caf` | non, désolé, seulement en espèces. | nohn, day-zo-LAY, suhl-MAHN ahn neh-SPES. | conversation: No, sorry, cash only. |  |
-| `2fd9c03355` | pas de problème. voilà. gardez la monnaie. | pa duh pro-BLEM. vwa-LA. gar-DAY la mo-NEH. | conversation: No problem. Here you go. Keep the change. |  |
+| `aec1bcd7ca` | ni angahe? | nee an-ga-heh? | how much is it? |  |
+| `b6534c6838` | amafaranga | a-ma-fa-ran-ga | money, francs |  |
+| `c37cd91bca` | ni amafaranga igihumbi | nee a-ma-fa-ran-ga ee-ghee-hoom-bee | it's a thousand francs |  |
+| `1d487a6347` | ni amafaranga ibihumbi bibiri | nee a-ma-fa-ran-ga ee-bee-hoom-bee bee-bee-ree | it's two thousand francs |  |
+| `ab7b90151b` | amafaranga ibihumbi bitanu | a-ma-fa-ran-ga ee-bee-hoom-bee bee-ta-noo | five thousand francs |  |
+| `5eada60be8` | birahenze | bee-ra-hen-zeh | it's expensive |  |
+| `1e9fbe93e3` | birahenze cane! | bee-ra-hen-zeh cha-neh! | it's very expensive! |  |
+| `30b459a72a` | gabanya gato | ga-ba-nya ga-to | lower it a little |  |
+| `23f6f2118d` | mfise amafaranga | mfee-seh a-ma-fa-ran-ga | I have money |  |
+| `4a43717ebd` | simfise amafaranga | seem-fee-seh a-ma-fa-ran-ga | I don't have money |  |
+| `ccc9348186` | mpa iki, ndakwinginze | mpa ee-kee, nda-kween-gheen-zeh | give me this, please |  |
+| `652562bab8` | amahoro! ni angahe? | a-ma-ho-ro! nee an-ga-heh? | conversation: Hello! How much is it? |  |
+| `426cfe3bce` | ni amafaranga ibihumbi bitanu. | nee a-ma-fa-ran-ga ee-bee-hoom-bee bee-ta-noo. | conversation: It's five thousand francs. |  |
+| `548d5834b2` | birahenze cane! gabanya gato. | bee-ra-hen-zeh cha-neh! ga-ba-nya ga-to. | conversation: That's very expensive! Lower it a little. |  |
+| `871f799c2f` | ibihumbi bine? | ee-bee-hoom-bee bee-neh? | conversation: Four thousand? |  |
+| `b8734cb89e` | ibihumbi bitatu, ndakwinginze. | ee-bee-hoom-bee bee-ta-too, nda-kween-gheen-zeh. | conversation: Three thousand, please. |  |
+| `532f73ed7a` | ego, ni vyiza. | eh-go, nee vyee-za. | conversation: Yes, okay. |  |
+| `ffa0120027` | urakoze cane! | oo-ra-ko-zeh cha-neh! | conversation: Thank you very much! |  |
+| `abf1a8e80a` | ntaco. gira amahoro! | nta-cho. ghee-ra a-ma-ho-ro! | conversation: It's nothing. Goodbye! |  |
 
 ## Unit 5 · Want, have, can
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `fa5c239ea4` | je veux | zhuh vuh | I want |  |
-| `98cb57f3a3` | je voudrais | zhuh voo-DREH | I'd like |  |
-| `d2046aa1b9` | je voudrais un café | zhuh voo-dreh zuhn ka-FAY | I'd like a coffee |  |
-| `0184cf2544` | j'ai faim | zhay fan | I'm hungry |  |
-| `304a2ac91e` | j'ai soif | zhay swaf | I'm thirsty |  |
-| `d18cb1e34c` | je n'ai pas le temps | zhuh neh pa luh tahn | I don't have time |  |
-| `62ac88ca00` | tu as le temps? | tew a luh tahn? | do you have time? |  |
-| `ceb2ca9352` | je peux? | zhuh puh? | may I? |  |
-| `8cb0104910` | je peux entrer? | zhuh puh ahn-TRAY? | may I come in? |  |
-| `361727dfd5` | j'ai besoin d'aide | zhay buh-ZWAN ded | I need help |  |
-| `3ef088dd80` | je ne peux pas | zhuh nuh puh pa | I can't |  |
-| `8f796854b6` | tu peux m'aider? | tew puh meh-DAY? | can you help me? |  |
-| `c8a77cf2a8` | bonjour! je peux entrer? | bohn-ZHOOR! zhuh puh ahn-TRAY? | conversation: Hello! May I come in? |  |
-| `2a50231ab9` | bien sûr! tu as faim? | byan sewr! tew a fan? | conversation: Of course! Are you hungry? |  |
-| `f7d654f12c` | non, merci. mais j'ai soif. | nohn, mehr-SEE. meh zhay swaf. | conversation: No, thanks. But I'm thirsty. |  |
-| `f7c161499a` | je t'apporte une carafe d'eau. | zhuh ta-PORT ewn ka-RAF doh. | conversation: I'll bring you a jug of water. |  |
-| `26850b09c6` | merci. tu as le temps ce soir? j'ai besoin d'aide. | mehr-SEE. tew a luh tahn suh swar? zhay buh-ZWAN ded. | conversation: Thanks. Do you have time tonight? I need help. |  |
-| `a7e98c698a` | ce soir, je ne peux pas. demain? | suh swar, zhuh nuh puh pa. duh-MAN? | conversation: Tonight I can't. Tomorrow? |  |
-| `a5e53f4883` | d'accord, demain. | da-KOR, duh-MAN. | conversation: Okay, tomorrow. |  |
+| `4126cd43bb` | ndashaka amazi | nda-sha-ka a-ma-zee | I want water |  |
+| `f6f1010de2` | sinshaka | seen-sha-ka | I don't want it |  |
+| `6b32fb4133` | urashaka iki? | oo-ra-sha-ka ee-kee? | what do you want? |  |
+| `e6df76169e` | mfise | mfee-seh | I have |  |
+| `857f7d243d` | ufise umukate? | oo-fee-seh oo-moo-ka-teh? | do you have bread? |  |
+| `f462f843a1` | dufise | doo-fee-seh | we have |  |
+| `4d0fcdd5d1` | nshobora kugufasha? | nsho-bo-ra koo-goo-fa-sha? | can I help you? |  |
+| `f52b5a5cd3` | mfasha, ndakwinginze | mfa-sha, nda-kween-gheen-zeh | help me, please |  |
+| `9308216997` | sinshobora | seen-sho-bo-ra | I can't |  |
+| `14d30559d1` | ndabikeneye | nda-bee-keh-neh-yeh | I need it |  |
+| `a4c80473c9` | ndabikunda | nda-bee-koon-da | I like it |  |
+| `5bcafb7a1c` | ndagukunda | nda-goo-koon-da | I love you |  |
+| `15dd4f9768` | kaze! nshobora kugufasha? | ka-zeh! nsho-bo-ra koo-goo-fa-sha? | conversation: Welcome! Can I help you? |  |
+| `7bf5265911` | ego. ndashaka amazi. | eh-go. nda-sha-ka a-ma-zee. | conversation: Yes. I want water. |  |
+| `4c96f8c9fa` | ego. urashaka iki kandi? | eh-go. oo-ra-sha-ka ee-kee kan-dee? | conversation: Okay. What else do you want? |  |
+| `478dec0968` | oya, simfise umukate. | o-ya, seem-fee-seh oo-moo-ka-teh. | conversation: No, I don't have bread. |  |
+| `28e3a010a9` | ntaco. amazi ni angahe? | nta-cho. a-ma-zee nee an-ga-heh? | conversation: No problem. How much is the water? |  |
+| `a70279e049` | igihumbi. | ee-ghee-hoom-bee. | conversation: A thousand. |  |
+| `286a8ca7aa` | urakoze! | oo-ra-ko-zeh! | conversation: Thank you! |  |
 
 ## Unit 6 · Questions
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `c4f7973711` | où sont les toilettes? | oo sohn lay twa-LET? | where is the bathroom? |  |
-| `ceb61627c0` | qu'est-ce que c'est? | kes kuh say? | what is it? |  |
-| `569e4a6575` | qui est-ce? | kee es? | who is it? |  |
-| `4a189f1de2` | quand? | kahn? | when? |  |
-| `3b0a659834` | pourquoi? | poor-KWA? | why? |  |
-| `119a358bb2` | lequel? | luh-KEL? | which one? |  |
-| `aefa6680bd` | ça ouvre à quelle heure? | sa oovr a ke LUHR? | what time does it open? |  |
-| `8334367fe5` | ça ferme à quelle heure? | sa ferm a ke LUHR? | what time does it close? |  |
-| `a58beba0ea` | c'est ouvert? | say too-VEHR? | is it open? |  |
-| `3b7f3c6633` | c'est fermé | say fehr-MAY | it's closed |  |
-| `f2ea47b303` | excusez-moi, qu'est-ce que c'est? | ek-skew-zay-MWA, kes kuh say? | conversation: Excuse me, what is it? |  |
-| `f7fa6aa36a` | c'est un tableau très ancien. | say tuhn ta-BLOH treh zahn-SYAN. | conversation: It's a very old painting. |  |
-| `a9cff6c075` | ah! et le musée ferme à quelle heure? | a! ay luh mew-ZAY ferm a ke LUHR? | conversation: Ah! And what time does the museum close? |  |
-| `ee29b3d4b1` | à six heures. | a see ZUHR. | conversation: At six o'clock. |  |
-| `3df46151a8` | et demain, il ouvre à quelle heure? | ay duh-MAN, ee LOOVR a ke LUHR? | conversation: And tomorrow, what time does it open? |  |
-| `bef5c952b4` | demain, c'est fermé. c'est lundi. | duh-MAN, say fehr-MAY. say luhn-DEE. | conversation: Tomorrow it's closed. It's Monday. |  |
-| `9a22733adf` | le lundi, le musée est fermé. | luh luhn-DEE, luh mew-ZAY eh fehr-MAY. | conversation: On Mondays the museum is closed. |  |
+| `31a036cd3f` | ni nde? | nee ndeh? | who is it? |  |
+| `f35cfbb5f3` | ni iki? | nee ee-kee? | what is it? |  |
+| `c4a5fcf5d6` | uri he? | oo-ree heh? | where are you? |  |
+| `65321871d4` | ndi hano | ndee ha-no | I'm here |  |
+| `a78a379313` | ryari? | rya-ree? | when? |  |
+| `61d3d60fa1` | uzoza ryari? | oo-zo-za rya-ree? | when will you come? |  |
+| `25776613f2` | gute? | goo-teh? | how? |  |
+| `7a9b471f75` | bimeze gute? | bee-meh-zeh goo-teh? | how are things? |  |
+| `e69345900a` | kubera iki? | koo-beh-ra ee-kee? | why? |  |
+| `e31d4242d8` | ufise abana bangahe? | oo-fee-seh a-ba-na ban-ga-heh? | how many children do you have? |  |
+| `276510f55b` | witwa nde? | wee-twa ndeh? | what's your name? |  |
+| `2c1a847db9` | amahoro! uri he? | a-ma-ho-ro! oo-ree heh? | conversation: Hello! Where are you? |  |
+| `d1767d8be2` | ndi hano mu Burundi! | ndee ha-no moo boo-roon-dee! | conversation: I'm here in Burundi! |  |
+| `d0c51a8599` | koko? bimeze gute? | ko-ko? bee-meh-zeh goo-teh? | conversation: Really? How are things? |  |
+| `e635fd0ba8` | ni meza. nawe? | nee meh-za. na-weh? | conversation: Good. And you? |  |
+| `41754e48ba` | ni meza. uzoza ryari? | nee meh-za. oo-zo-za rya-ree? | conversation: Good. When will you come? |  |
+| `7d0a1b60c7` | nzoza ejo. | nzo-za eh-jo. | conversation: I'll come tomorrow. |  |
+| `f22ec2a0d9` | ni vyiza cane! tuzobonana ejo. | nee vyee-za cha-neh! too-zo-bo-na-na eh-jo. | conversation: Very good! See you tomorrow. |  |
+| `22c543f249` | ego, turabonana! | eh-go, too-ra-bo-na-na! | conversation: Yes, see you! |  |
 
-## Unit 7 · At the café
+## Unit 7 · Food and drink
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `c3f7723e3e` | un café, s'il vous plaît | uhn ka-FAY, seel voo PLEH | an espresso, please |  |
-| `80b3cc6c54` | un café crème | uhn ka-fay KREM | a coffee with milk |  |
-| `826754c325` | un croissant | uhn krwa-SAHN | a croissant |  |
-| `a1ea70f0cc` | une carafe d'eau | ewn ka-RAF doh | a jug of tap water |  |
-| `7c1b388546` | plate ou gazeuse? | plat oo ga-ZUHZ? | still or sparkling? |  |
-| `367edf2393` | en terrasse | ahn teh-RAS | outside, on the terrace |  |
-| `2b6ccf217f` | à emporter | a ahn-por-TAY | to take away |  |
-| `1fc341f9ba` | je vous dois combien? | zhuh voo dwa kohn-BYAN? | how much do I owe you? |  |
-| `2bfcf95e36` | une table pour deux | ewn tabl poor duh | a table for two |  |
-| `7a42b905ec` | un autre, s'il vous plaît | uhn nohtr, seel voo PLEH | another one, please |  |
-| `23afd33933` | bonjour! vous désirez? | bohn-ZHOOR! voo day-zee-RAY? | conversation: Hello! What would you like? |  |
-| `5df93ac954` | bonjour! un café crème, s'il vous plaît. | bohn-ZHOOR! uhn ka-fay KREM, seel voo PLEH. | conversation: Hello! A coffee with milk, please. |  |
-| `519b6c11ad` | et avec ça? | ay a-VEK sa? | conversation: Anything else? |  |
-| `4c92fd0ab5` | un croissant et une carafe d'eau. | uhn krwa-SAHN ay ewn ka-RAF doh. | conversation: A croissant and a jug of water. |  |
-| `8e58e27c6f` | sur place ou à emporter? | sewr plas oo a ahn-por-TAY? | conversation: For here or to take away? |  |
-| `34832b0765` | sur place, en terrasse. | sewr plas, ahn teh-RAS. | conversation: For here, on the terrace. |  |
-| `496a8d6911` | très bien. voilà. | treh byan. vwa-LA. | conversation: Very good. Here you go. |  |
-| `9046fc2d72` | merci! je vous dois combien? | mehr-SEE! zhuh voo dwa kohn-BYAN? | conversation: Thank you! How much do I owe you? |  |
+| `1c2a41b88a` | ndashonje | nda-shon-jeh | I'm hungry |  |
+| `1f230794d7` | mfise inyota | mfee-seh ee-nyo-ta | I'm thirsty |  |
+| `ead63ff81e` | ndashaka kurya | nda-sha-ka koo-rya | I want to eat |  |
+| `0e3dda4a1b` | amazi | a-ma-zee | water |  |
+| `80c50382d7` | icayi | ee-cha-yee | tea |  |
+| `4ff3d770a7` | ikawa | ee-ka-wa | coffee |  |
+| `885da03224` | amata | a-ma-ta | milk |  |
+| `51696c6e93` | umukate | oo-moo-ka-teh | bread |  |
+| `7b87aaf98b` | inyama | ee-nya-ma | meat |  |
+| `ca0ab72628` | ifi | ee-fee | fish |  |
+| `4589904e30` | ibiharage | ee-bee-ha-ra-gheh | beans |  |
+| `21e207f6da` | umuceri | oo-moo-cheh-ree | rice |  |
+| `dbb112f74d` | ibitoke | ee-bee-to-keh | bananas (for cooking) |  |
+| `0f4d758455` | biraryoshe | bee-ra-ryo-sheh | it's delicious |  |
+| `e1e737a824` | ndahaze | nda-ha-zeh | I'm full |  |
+| `375891aec6` | sindya inyama | seen-dya ee-nya-ma | I don't eat meat |  |
+| `f24a41632d` | urashonje? | oo-ra-shon-jeh? | conversation: Are you hungry? |  |
+| `36113b3974` | ego, ndashonje cane! | eh-go, nda-shon-jeh cha-neh! | conversation: Yes, I'm very hungry! |  |
+| `d09a0019b3` | dufise ibiharage, umuceri n'inyama. | doo-fee-seh ee-bee-ha-ra-gheh, oo-moo-cheh-ree nee-nya-ma. | conversation: We have beans, rice and meat. |  |
+| `48282ce8ee` | urashaka icayi canke amazi? | oo-ra-sha-ka ee-cha-yee chan-keh a-ma-zee? | conversation: Do you want tea or water? |  |
+| `97f6ce991d` | amazi, ndakwinginze. mfise inyota. | a-ma-zee, nda-kween-gheen-zeh. mfee-seh ee-nyo-ta. | conversation: Water, please. I'm thirsty. |  |
+| `d907886194` | biraryoshe? | bee-ra-ryo-sheh? | conversation: Is it delicious? |  |
+| `7d27ce7933` | ego, biraryoshe cane! urakoze. | eh-go, bee-ra-ryo-sheh cha-neh! oo-ra-ko-zeh. | conversation: Yes, it's very delicious! Thank you. |  |
+| `b5c0f92038` | urashaka kandi? | oo-ra-sha-ka kan-dee? | conversation: Do you want more? |  |
+| `dd690fc260` | oya, urakoze. ndahaze! | o-ya, oo-ra-ko-zeh. nda-ha-zeh! | conversation: No, thank you. I'm full! |  |
 
-## Unit 8 · Food
+## Unit 8 · At the market
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `5a31efd374` | la carte, s'il vous plaît | la kart, seel voo PLEH | the menu, please |  |
-| `704ba58c71` | qu'est-ce que vous me conseillez? | kes kuh voo muh kohn-seh-YAY? | what do you recommend? (polite) |  |
-| `2b439ca589` | je suis végétarienne | zhuh swee vay-zhay-ta-RYEN | I'm vegetarian |  |
-| `24f1a2a2a6` | je suis allergique aux noix | zhuh swee za-lehr-ZHEEK oh nwa | I'm allergic to nuts |  |
-| `767b7ec727` | aux noix | oh nwa | part of: I'm allergic to nuts |  |
-| `ce23321b7d` | un steak-frites | uhn stek-FREET | steak and fries |  |
-| `6a3344ff6e` | un verre de vin rouge | uhn vehr duh van roozh | a glass of red wine |  |
-| `55327c73fd` | vin rouge | van roozh | part of: a glass of red wine |  |
-| `59f3a0fa3a` | un plateau de fromages | uhn pla-TOH duh fro-MAZH | a cheese platter |  |
-| `3acf993870` | une baguette, s'il vous plaît | ewn ba-GET, seel voo PLEH | a baguette, please |  |
-| `14bc824809` | bon appétit | boh na-pay-TEE | enjoy your meal |  |
-| `78d8a1e773` | c'est délicieux | say day-lee-SYUH | it's delicious |  |
-| `4bfcf07737` | je n'ai plus faim | zhuh neh plew fan | I'm full |  |
-| `8d77fbfae8` | qu'est-ce que tu prends? | kes kuh tew prahn? | conversation: What are you having? |  |
-| `912e603200` | je ne sais pas. tu connais un bon plat ici? | zhuh nuh seh pa. tew ko-NEH uhn bohn pla ee-SEE? | conversation: I don't know. Do you know a good dish here? |  |
-| `8bdfc8322a` | le steak-frites est très bon. | luh stek-FREET eh treh bohn. | conversation: The steak and fries is very good. |  |
-| `1ad05298be` | je suis végétarienne. | zhuh swee vay-zhay-ta-RYEN. | conversation: I'm vegetarian. |  |
-| `961349fe8e` | alors le plateau de fromages! | a-LOR luh pla-TOH duh fro-MAZH! | conversation: Then the cheese platter! |  |
-| `3608738929` | parfait. et un verre de vin rouge. | par-FEH. ay uhn vehr duh van roozh. | conversation: Perfect. And a glass of red wine. |  |
-| `369a1df413` | bon appétit! | boh na-pay-TEE! | conversation: Enjoy your meal! |  |
+| `e55133d8cc` | isoko | ee-so-ko | the market |  |
+| `e7d26a70f8` | ngiye ku isoko | nghee-yeh koo ee-so-ko | I'm going to the market |  |
+| `abd09dd839` | ndashaka kugura ibitoke | nda-sha-ka koo-goo-ra ee-bee-to-keh | I want to buy bananas |  |
+| `c8793ae2f1` | ushaka bingahe? | oo-sha-ka been-ga-heh? | how many do you want? |  |
+| `14df521811` | ibijumbu | ee-bee-joom-boo | sweet potatoes |  |
+| `35369281cb` | imboga | eem-bo-ga | vegetables, greens |  |
+| `f5972b599f` | imbuto | eem-boo-to | fruit |  |
+| `dc709e065f` | amagi | a-ma-ghee | eggs |  |
+| `f7ff509c9a` | umunyu | oo-moo-nyoo | salt |  |
+| `058c6b8ec5` | isukari | ee-soo-ka-ree | sugar |  |
+| `37ffa916a4` | iki, ndakwinginze | ee-kee, nda-kween-gheen-zeh | this one, please |  |
+| `0e32435717` | birahagije | bee-ra-ha-ghee-jeh | that's enough |  |
+| `94417e0a4c` | mwiriwe! urashaka iki? | mwee-ree-weh! oo-ra-sha-ka ee-kee? | conversation: Good afternoon! What do you want? |  |
+| `e69b5a9a3a` | ndashaka kugura ibitoke. | nda-sha-ka koo-goo-ra ee-bee-to-keh. | conversation: I want to buy bananas. |  |
+| `de7abaa931` | icumi. kandi ufise amagi? | ee-choo-mee. kan-dee oo-fee-seh a-ma-ghee? | conversation: Ten. And do you have eggs? |  |
+| `f7947ed347` | ego, dufise amagi. | eh-go, doo-fee-seh a-ma-ghee. | conversation: Yes, we have eggs. |  |
+| `00e3c34120` | ni amafaranga ibihumbi bitatu. | nee a-ma-fa-ran-ga ee-bee-hoom-bee bee-ta-too. | conversation: It's three thousand francs. |  |
+| `6a3779199c` | ni vyiza. birahagije, urakoze! | nee vyee-za. bee-ra-ha-ghee-jeh, oo-ra-ko-zeh! | conversation: Okay. That's enough, thank you! |  |
 
-## Unit 9 · Shopping
+## Unit 9 · Around town
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `377377eb5b` | je regarde seulement | zhuh ruh-GARD suhl-MAHN | I'm just looking |  |
-| `59d939d039` | je peux l'essayer? | zhuh puh leh-seh-YAY? | can I try it on? |  |
-| `26d84023ba` | quelle taille? | kel tie? | what size? |  |
-| `cd661664b8` | vous avez la taille au-dessus? | voo za-VAY la tie oh-duh-SEW? | do you have the next size up? (polite) |  |
-| `84def433af` | la taille au-dessus? | la tie oh-duh-SEW? | part of: do you have the next size up? (polite) |  |
-| `3bdcc91203` | c'est trop grand | say troh grahn | it's too big |  |
-| `8715bb418f` | je le prends | zhuh luh prahn | I'll take it |  |
-| `dd0898d332` | un sac, s'il vous plaît | uhn sak, seel voo PLEH | a bag, please |  |
-| `92d5a1a791` | au marché | oh mar-SHAY | at the market |  |
-| `d9783f0d3e` | un kilo de tomates | uhn kee-LOH duh to-MAT | a kilo of tomatoes |  |
-| `67d5726e1b` | un demi-kilo | uhn duh-mee-kee-LOH | half a kilo |  |
-| `ff204a7198` | bonjour! je peux vous aider? | bohn-ZHOOR! zhuh puh voo zeh-DAY? | conversation: Hello! Can I help you? |  |
-| `6d0a6ecd0e` | bonjour! je regarde seulement, merci. | bohn-ZHOOR! zhuh ruh-GARD suhl-MAHN, mehr-SEE. | conversation: Hello! I'm just looking, thanks. |  |
-| `ad45a17b5b` | d'accord. | da-KOR. | conversation: All right. |  |
-| `ff3644de25` | excusez-moi, je peux l'essayer? | ek-skew-zay-MWA, zhuh puh leh-seh-YAY? | conversation: Excuse me, can I try it on? |  |
-| `00f60ecdf6` | bien sûr. quelle taille? | byan sewr. kel tie? | conversation: Of course. What size? |  |
-| `d92bf85341` | c'est trop grand. vous avez la taille au-dessous? | say troh grahn. voo za-VAY la tie oh-duh-SOO? | conversation: It is too big. Do you have the next size down? |  |
-| `66b046c6ba` | oui, voilà. | wee, vwa-LA. | conversation: Yes, here you are. |  |
-| `33a2fe4d9b` | parfait, je le prends! | par-FEH, zhuh luh prahn! | conversation: Perfect, I'll take it! |  |
+| `ca2f655db9` | inzu | een-zoo | house, home |  |
+| `c371eebbca` | ndi mu nzu | ndee moo nzoo | I'm at home |  |
+| `a52e95e63b` | ishure | ee-shoo-reh | school |  |
+| `31b53f1306` | urusengero | oo-roo-sen-gheh-ro | church |  |
+| `c734fa6ba1` | ibitaro | ee-bee-ta-ro | hospital |  |
+| `ff268570c9` | iduka | ee-doo-ka | shop |  |
+| `7fdba64a65` | inzira | een-zee-ra | road, path |  |
+| `0d6da82cf7` | isoko riri he? | ee-so-ko ree-ree heh? | where is the market? |  |
+| `c8c3fa754e` | riri hafi | ree-ree ha-fee | it's near |  |
+| `7c5492831b` | riri kure | ree-ree koo-reh | it's far |  |
+| `fcbb7c261e` | riri hariya | ree-ree ha-ree-ya | it's over there |  |
+| `c8d96e1fbe` | narazimiye | na-ra-zee-mee-yeh | I got lost |  |
+| `9d29d1dea4` | ngiye i muhira | nghee-yeh ee moo-hee-ra | I'm going home |  |
+| `d0c3e70ebc` | mbabarira, isoko riri he? | mba-ba-ree-ra, ee-so-ko ree-ree heh? | conversation: Excuse me, where is the market? |  |
+| `a0855ca712` | isoko? riri hariya. | ee-so-ko? ree-ree ha-ree-ya. | conversation: The market? It's over there. |  |
+| `7084021065` | riri kure? | ree-ree koo-reh? | conversation: Is it far? |  |
+| `e6a0fbec6b` | oya, riri hafi. | o-ya, ree-ree ha-fee. | conversation: No, it's near. |  |
+| `159d66474e` | narazimiye! | na-ra-zee-mee-yeh! | conversation: I got lost! |  |
+| `12bdeda1f6` | ntaco. ngwino, tugende hamwe. | nta-cho. ngwee-no, too-ghen-deh ha-mweh. | conversation: No problem. Come, let's go together. |  |
+| `5716017c79` | ntaco! | nta-cho! | conversation: It's nothing! |  |
 
-## Unit 10 · Directions
+## Unit 10 · Getting around
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `648f8464ba` | où est la gare? | oo eh la gar? | where is the train station? |  |
-| `edd09a486e` | tout droit | too drwa | straight ahead |  |
-| `0bb35c1738` | à droite | a drwat | on the right |  |
-| `9fc634bffb` | à gauche | a gohsh | on the left |  |
-| `495f1d690e` | tournez à droite | toor-NAY a drwat | turn right (polite) |  |
-| `56ed97296d` | c'est loin? | say lwan? | is it far? |  |
-| `920e54427c` | c'est tout près | say too preh | it's very close |  |
-| `6fbd52d0c1` | dix minutes à pied | dee mee-NEWT a pyay | ten minutes on foot |  |
-| `6e55de2712` | je suis perdue | zhuh swee pehr-DEW | I'm lost |  |
-| `b0e1b07c3b` | sur la place | sewr la plas | on the square |  |
-| `292f6c6f07` | vous pouvez me montrer sur le plan? | voo poo-VAY muh mohn-TRAY sewr luh plahn? | can you show me on the map? (polite) |  |
-| `93e687fb16` | sur le plan? | sewr luh plahn? | part of: can you show me on the map? (polite) |  |
-| `836e7eb2f8` | excusez-moi, où est la gare? | ek-skew-zay-MWA, oo eh la gar? | conversation: Excuse me, where is the train station? |  |
-| `4da6f4581e` | tout droit, et après, à gauche. | too drwa, ay a-PREH, a gohsh. | conversation: Straight ahead, and then on the left. |  |
-| `8ef6abc10d` | non, c'est tout près. dix minutes à pied. | nohn, say too preh. dee mee-NEWT a pyay. | conversation: No, it's very close. Ten minutes on foot. |  |
-| `6414b8212e` | vous pouvez me montrer sur le plan? je suis perdue. | voo poo-VAY muh mohn-TRAY sewr luh plahn? zhuh swee pehr-DEW. | conversation: Can you show me on the map? I'm lost. |  |
-| `e785a55bd0` | bien sûr. nous sommes ici, et la gare est là. | byan sewr. noo som zee-SEE, ay la gar eh la. | conversation: Of course. We are here, and the station is there. |  |
+| `7d49014413` | imodoka | ee-mo-do-ka | car |  |
+| `2087e23c0b` | ipikipiki | ee-pee-kee-pee-kee | motorbike |  |
+| `e49691e5de` | igare | ee-ga-reh | bicycle |  |
+| `132daecac9` | ngiye i Bujumbura | nghee-yeh ee boo-joom-boo-ra | I'm going to Bujumbura |  |
+| `0d8740a1a7` | ngenda gute i Gitega? | nghen-da goo-teh ee ghee-teh-ga? | how do I get to Gitega? |  |
+| `44d48cf756` | njana ku isoko, ndakwinginze | nja-na koo ee-so-ko, nda-kween-gheen-zeh | take me to the market, please |  |
+| `c01c30f665` | hagarara hano | ha-ga-ra-ra ha-no | stop here |  |
+| `023f0ae593` | genda buhoro! | ghen-da boo-ho-ro! | go slowly! |  |
+| `a6d37c40a3` | tugende | too-ghen-deh | let's go |  |
+| `7337a7d0a1` | rindira gato | reen-dee-ra ga-to | wait a little |  |
+| `046b3fdc7d` | twashitse | twa-shee-tseh | we've arrived |  |
+| `2456165e0e` | n'ingoga | neen-go-ga | quickly |  |
+| `ac53f3b0e6` | njana ku isoko, ndakwinginze. | nja-na koo ee-so-ko, nda-kween-gheen-zeh. | conversation: Take me to the market, please. |  |
+| `06a8d040d8` | ego. ni amafaranga igihumbi. | eh-go. nee a-ma-fa-ran-ga ee-ghee-hoom-bee. | conversation: Okay. It's a thousand francs. |  |
+| `5964c7ab4b` | ni vyiza. tugende! | nee vyee-za. too-ghen-deh! | conversation: Okay. Let's go! |  |
+| `527b7b2d84` | twashitse! | twa-shee-tseh! | conversation: We've arrived! |  |
+| `b07ebadcb4` | oya, si hano. isoko riri he? | o-ya, see ha-no. ee-so-ko ree-ree heh? | conversation: No, it's not here. Where is the market? |  |
+| `8c2d17973e` | riri hafi, hariya. | ree-ree ha-fee, ha-ree-ya. | conversation: It's near, over there. |  |
+| `a57af7b0fd` | ah! hagarara hano. urakoze! | ah! ha-ga-ra-ra ha-no. oo-ra-ko-zeh! | conversation: Ah! Stop here. Thank you! |  |
 
-## Unit 11 · Trains and the metro
+## Unit 11 · About you
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `6bdb650500` | un billet pour Paris | uhn bee-YEH poor pa-REE | a ticket to Paris |  |
-| `4236376af6` | aller-retour | a-lay-ruh-TOOR | round trip |  |
-| `361d521a24` | il part de quel quai? | eel par duh kel keh? | which platform does it leave from? |  |
-| `0d5ec2d98d` | le train a du retard | luh tran a dew ruh-TAR | the train is late |  |
-| `42cdc849bc` | il faut composter le billet? | eel foh kohn-pos-TAY luh bee-YEH? | do I have to stamp the ticket? |  |
-| `bd5b42e674` | quel bus va au centre-ville? | kel bews va oh sahn-truh-VEEL? | which bus goes downtown? |  |
-| `df751c0f50` | va au centre-ville? | va oh sahn-truh-VEEL? | part of: which bus goes downtown? |  |
-| `b57f5216ab` | le prochain arrêt | luh pro-SHAN na-REH | the next stop |  |
-| `a587ad6b3a` | je descends ici | zhuh deh-SAHN zee-SEE | I'm getting off here |  |
-| `4955bd4b9f` | vous pouvez m'appeler un taxi? | voo poo-VAY ma-PLAY uhn tak-SEE? | can you call me a taxi? (polite) |  |
-| `88e15fe258` | il faut combien de temps? | eel foh kohn-BYAN duh tahn? | how long does it take? |  |
-| `a445a9c9c6` | où est le métro? | oo eh luh may-TROH? | where is the metro? |  |
-| `fc6b5e307d` | bonjour, un billet pour Paris, s'il vous plaît. | bohn-ZHOOR, uhn bee-YEH poor pa-REE, seel voo PLEH. | conversation: Hello, a ticket to Paris, please. |  |
-| `515ace87b7` | aller simple ou aller-retour? | a-LAY sanpl oo a-lay-ruh-TOOR? | conversation: One way or round trip? |  |
-| `8e2f2e4203` | aller-retour. il part de quel quai? | a-lay-ruh-TOOR. eel par duh kel keh? | conversation: Round trip. Which platform does it leave from? |  |
-| `5495fd528b` | quai trois. mais le train a du retard. | keh trwa. meh luh tran a dew ruh-TAR. | conversation: Platform three. But the train is late. |  |
-| `254679a1ef` | oh là là. il faut combien de temps pour Paris? | oh la LA. eel foh kohn-BYAN duh tahn poor pa-REE? | conversation: Oh dear. How long does it take to Paris? |  |
-| `3768f846ce` | deux heures. | duh ZUHR. | conversation: Two hours. |  |
-| `5cd99e969c` | non, ce n'est pas nécessaire. bon voyage! | nohn, suh neh pa nay-seh-SEHR. bohn vwa-YAZH! | conversation: No, it is not necessary. Have a good trip! |  |
+| `124a9544ae` | nitwa Eric | nee-twa eh-rich | my name is Eric |  |
+| `8f5033a31a` | ukomoka he? | oo-ko-mo-ka heh? | where are you from? |  |
+| `5af41bc6ec` | nkomoka muri Amerika | nko-mo-ka moo-ree a-meh-ree-ka | I'm from America |  |
+| `98c5153bca` | ndi umunyamerika | ndee oo-moo-nya-meh-ree-ka | I'm American |  |
+| `64151074d1` | uri umurundi? | oo-ree oo-moo-roon-dee? | are you Burundian? |  |
+| `0b907203b0` | ego, ndi umurundi | eh-go, ndee oo-moo-roon-dee | yes, I'm Burundian |  |
+| `5396029b1e` | utuye he? | oo-too-yeh heh? | where do you live? |  |
+| `f1d4e2264c` | ntuye i Bujumbura | ntoo-yeh ee boo-joom-boo-ra | I live in Bujumbura |  |
+| `098b9a7f97` | ndanezerewe | nda-neh-zeh-reh-weh | I'm happy (to meet you) |  |
+| `005bdd44d2` | ndi umushitsi | ndee oo-moo-shee-tsee | I'm a visitor |  |
+| `efce17c8e6` | ni ubwa mbere ndi mu Burundi | nee oo-bwa mbeh-reh ndee moo boo-roon-dee | it's my first time in Burundi |  |
+| `acdd6ae755` | amahoro! witwa nde? | a-ma-ho-ro! wee-twa ndeh? | conversation: Hello! What's your name? |  |
+| `a64e8d0afe` | nitwa… nawe? | nee-twa… na-weh? | conversation: My name is… And you? |  |
+| `85246c5dcd` | nanje nitwa Claude. ukomoka he? | nan-jeh nee-twa chla-oo-deh. oo-ko-mo-ka heh? | conversation: My name is Claude. Where are you from? |  |
+| `74e5891b56` | nkomoka muri Amerika. | nko-mo-ka moo-ree a-meh-ree-ka. | conversation: I'm from America. |  |
+| `b5f1fc4ca1` | ubu ntuye i Bujumbura. | oo-boo ntoo-yeh ee boo-joom-boo-ra. | conversation: Now I live in Bujumbura. |  |
+| `f4cf83f299` | uravuga ikirundi neza! | oo-ra-voo-ga ee-kee-roon-dee neh-za! | conversation: You speak Kirundi well! |  |
+| `3f77dfbaf7` | oya, buhoro buhoro. ndiga ikirundi. | o-ya, boo-ho-ro boo-ho-ro. ndee-ga ee-kee-roon-dee. | conversation: No, a little. I'm learning Kirundi. |  |
+| `e22ae835ee` | ndanezerewe! | nda-neh-zeh-reh-weh! | conversation: Pleased to meet you! |  |
+| `11af38154a` | nanje ndanezerewe! | nan-jeh nda-neh-zeh-reh-weh! | conversation: I'm pleased too! |  |
 
-## Unit 12 · At the airport
+## Unit 12 · Family
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `d08f0f6afb` | votre passeport, s'il vous plaît | votr pas-POR, seel voo PLEH | your passport, please |  |
-| `cfbc4b745d` | mon vol a du retard | mohn vol a dew ruh-TAR | my flight is delayed |  |
-| `1c9fc08e19` | où est la porte d'embarquement? | oo eh la port dahn-bar-kuh-MAHN? | where is the boarding gate? |  |
-| `d89d68dcbc` | la porte d'embarquement? | la port dahn-bar-kuh-MAHN? | part of: where is the boarding gate? |  |
-| `b6b6e82f4f` | j'ai perdu ma valise | zhay pehr-DEW ma va-LEEZ | I've lost my suitcase |  |
-| `c55f286786` | rien à déclarer | ryan na day-kla-RAY | nothing to declare |  |
-| `cbfcf84db4` | je suis en vacances | zhuh swee zahn va-KAHNS | I'm on vacation |  |
-| `71ffa754d2` | pour deux semaines | poor duh suh-MEN | for two weeks |  |
-| `8c72f26105` | j'ai raté mon vol | zhay ra-TAY mohn vol | I missed my flight |  |
-| `fc52c8d5d4` | comment aller à l'aéroport? | ko-mahn ta-LAY a la-ay-ro-POR? | how do I get to the airport? |  |
-| `780dbdbcc3` | bonjour. votre passeport, s'il vous plaît. | bohn-ZHOOR. votr pas-POR, seel voo PLEH. | conversation: Hello. Your passport, please. |  |
-| `5d7432d8eb` | bonjour. voilà. | bohn-ZHOOR. vwa-LA. | conversation: Hello. Here you are. |  |
-| `052d1d8cb6` | vous êtes en vacances? | voo zet ahn va-KAHNS? | conversation: Are you on vacation? |  |
-| `d1210207e2` | oui, je suis en vacances. | wee, zhuh swee zahn va-KAHNS. | conversation: Yes, I'm on vacation. |  |
-| `a2b490d4ac` | pour combien de temps? | poor kohn-BYAN duh tahn? | conversation: For how long? |  |
-| `8353045369` | pour deux semaines. | poor duh suh-MEN. | conversation: For two weeks. |  |
-| `f30c6ec596` | quelque chose à déclarer? | kel-kuh shoh za day-kla-RAY? | conversation: Anything to declare? |  |
-| `804cfd0d56` | non, rien à déclarer. | nohn, ryan na day-kla-RAY. | conversation: No, nothing to declare. |  |
+| `b7f1b5a377` | umuryango | oo-moo-ryan-go | family |  |
+| `a17c9aaa61` | data | da-ta | my father |  |
+| `99df988b77` | mama | ma-ma | my mother |  |
+| `b0f8208ad3` | abavyeyi banje | a-ba-vyeh-yee ban-jeh | my parents |  |
+| `186997cbb8` | umugore wanje | oo-moo-go-reh wan-jeh | my wife |  |
+| `e8134d7158` | umugabo wanje | oo-moo-ga-bo wan-jeh | my husband |  |
+| `06e576cf42` | abana banje | a-ba-na ban-jeh | my children |  |
+| `b678cd1128` | umuhungu wanje | oo-moo-hoon-goo wan-jeh | my son |  |
+| `bb48ec4c5e` | umukobwa wanje | oo-moo-ko-bwa wan-jeh | my daughter |  |
+| `e1ceeadb96` | mukuru wanje | moo-koo-roo wan-jeh | my older brother or sister |  |
+| `52c90bd2db` | murumuna wanje | moo-roo-moo-na wan-jeh | my younger brother or sister |  |
+| `341272c6c9` | sogokuru | so-go-koo-roo | grandfather |  |
+| `f53a90f34c` | nyogokuru | nyo-go-koo-roo | grandmother |  |
+| `86d0d30df4` | mfise abana babiri | mfee-seh a-ba-na ba-bee-ree | I have two children |  |
+| `7ec612781a` | simfise abana | seem-fee-seh a-ba-na | I don't have children |  |
+| `b05359a1e5` | uyu ni umugabo wanje. | oo-yoo nee oo-moo-ga-bo wan-jeh. | conversation: This is my husband. |  |
+| `779d33a86a` | mfise abana batatu. nawe? | mfee-seh a-ba-na ba-ta-too. na-weh? | conversation: I have three children. And you? |  |
+| `8c20e4cd21` | mfise abana babiri. | mfee-seh a-ba-na ba-bee-ree. | conversation: I have two children. |  |
+| `46266c330d` | abavyeyi bawe bari he? | a-ba-vyeh-yee ba-weh ba-ree heh? | conversation: Where are your parents? |  |
+| `2b48aa0ad3` | bari muri Amerika. | ba-ree moo-ree a-meh-ree-ka. | conversation: They're in America. |  |
+| `88c2358c4e` | urabakumbuye? | oo-ra-ba-koom-boo-yeh? | conversation: Do you miss them? |  |
+| `a9d76b6c3f` | ego, ndakumbuye umuryango wanje. | eh-go, nda-koom-boo-yeh oo-moo-ryan-go wan-jeh. | conversation: Yes, I miss my family. |  |
 
-## Unit 13 · At the hotel
+## Unit 13 · Days
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `4defd22360` | j'ai une réservation | zhay ewn ray-zehr-va-SYOHN | I have a reservation |  |
-| `b101fcca4a` | une chambre double | ewn shahnbr doobl | a double room |  |
-| `a3565b649c` | pour trois nuits | poor trwa nwee | for three nights |  |
-| `92190af010` | le petit-déjeuner est compris? | luh puh-tee-day-zhuh-NAY eh kohn-PREE? | is breakfast included? |  |
-| `6275efb371` | c'est quoi, le code wifi? | say kwa, luh kod wee-FEE? | what's the wifi code? |  |
-| `dcce07fb1d` | la clim ne marche pas | la kleem nuh marsh pa | the air conditioning doesn't work |  |
-| `7d001bf0b6` | j'ai perdu la clé | zhay pehr-DEW la klay | I've lost the key |  |
-| `89ffc97ab9` | je peux laisser mes bagages ici? | zhuh puh leh-SAY may ba-GAZH ee-SEE? | can I leave my bags here? |  |
-| `159ea4eb5f` | bonsoir. j'ai une réservation. | bohn-SWAR. zhay ewn ray-zehr-va-SYOHN. | conversation: Good evening. I have a reservation. |  |
-| `1f09298696` | bonsoir. oui: une chambre double, pour trois nuits. | bohn-SWAR. wee: ewn shahnbr doobl, poor trwa nwee. | conversation: Good evening. Yes: a double room, for three nights. |  |
-| `a361c11079` | oui, de sept heures à dix heures. | wee, duh seh TUHR a dee ZUHR. | conversation: Yes, from seven to ten o'clock. |  |
-| `f838270cf2` | et c'est quoi, le code wifi? | ay say kwa, luh kod wee-FEE? | conversation: And what's the wifi code? |  |
-| `8b9130fd81` | c'est sur la clé. voilà. | say sewr la klay. vwa-LA. | conversation: It's on the key. Here you are. |  |
-| `c0f8f45e6f` | merci. je peux laisser mes bagages ici demain? | mehr-SEE. zhuh puh leh-SAY may ba-GAZH ee-SEE duh-MAN? | conversation: Thank you. Can I leave my bags here tomorrow? |  |
+| `713d33b5ae` | uyu musi | oo-yoo moo-see | today |  |
+| `a2e5f936c3` | ejo | eh-jo | tomorrow; yesterday |  |
+| `0c219f3d51` | ubu | oo-boo | now |  |
+| `2e18d1b165` | ku wa mbere | koo wa mbeh-reh | Monday (the first) |  |
+| `9ba2eb68c6` | ku wa kabiri | koo wa ka-bee-ree | Tuesday (the second) |  |
+| `76842c7213` | ku wa gatatu | koo wa ga-ta-too | Wednesday |  |
+| `8f1921424d` | ku wa kane | koo wa ka-neh | Thursday |  |
+| `5ce2665b60` | ku wa gatanu | koo wa ga-ta-noo | Friday |  |
+| `25a10ff47a` | ku wa gatandatu | koo wa ga-tan-da-too | Saturday |  |
+| `722c79f66d` | ku w'iyinga | koo wee-yeen-ga | Sunday |  |
+| `e190f472cd` | tuzobonana ejo | too-zo-bo-na-na eh-jo | see you tomorrow |  |
+| `db6a15df10` | tuzobonana ku wa mbere | too-zo-bo-na-na koo wa mbeh-reh | see you on Monday |  |
+| `0940ff5e78` | nzoza ku wa kabiri. | nzo-za koo wa ka-bee-ree. | conversation: I'll come on Tuesday. |  |
+| `cbb5ab511e` | ku wa kabiri? mfise akazi kenshi. | koo wa ka-bee-ree? mfee-seh a-ka-zee ken-shee. | conversation: Tuesday? I'm very busy. |  |
+| `205a2025fd` | ku wa gatatu canke ku wa kane? | koo wa ga-ta-too chan-keh koo wa ka-neh? | conversation: Wednesday or Thursday? |  |
+| `ef5866a188` | ku wa kane ni vyiza. | koo wa ka-neh nee vyee-za. | conversation: Thursday is good. |  |
+| `a46ba958e6` | ni vyiza. tuzobonana ku wa kane. | nee vyee-za. too-zo-bo-na-na koo wa ka-neh. | conversation: Good. See you on Thursday. |  |
+| `9ca1c4768d` | ego, gira amahoro! | eh-go, ghee-ra a-ma-ho-ro! | conversation: Yes, goodbye! |  |
 
-## Unit 14 · About you
+## Unit 14 · Telling the time
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `89f7fa9f7d` | je suis américaine | zhuh swee za-may-ree-KEN | I'm American |  |
-| `b2794848c3` | tu viens d'où? | tew vyan doo? | where are you from? |  |
-| `d37f9a3e53` | je viens des États-Unis | zhuh vyan day zay-ta-zew-NEE | I'm from the United States |  |
-| `8edc31c140` | tu habites où? | tew a-BEET oo? | where do you live? |  |
-| `37d4d457a1` | j'habite en Amérique | zha-BEET ahn na-may-REEK | I live in America |  |
-| `9952924aef` | qu'est-ce que tu fais dans la vie? | kes kuh tew feh dahn la vee? | what do you do for work? |  |
-| `a4b82d8fac` | je suis étudiante | zhuh swee zay-tew-DYAHNT | I'm a student |  |
-| `bf2502642b` | je travaille dans un bureau | zhuh tra-VIE dahn zuhn bew-ROH | I work in an office |  |
-| `fd59d4545d` | tu es américain? | tew eh za-may-ree-KAN? | are you American? (to a man) |  |
-| `548c0b25e8` | tu es américaine? | tew eh za-may-ree-KEN? | are you American? (to a woman) |  |
-| `81b7fc398e` | tu es étudiant? | tew eh zay-tew-DYAHN? | are you a student? (to a man) |  |
-| `25e3befddb` | tu es étudiante? | tew eh zay-tew-DYAHNT? | are you a student? (to a woman) |  |
-| `d299cc475c` | je suis mariée | zhuh swee ma-RYAY | I'm married |  |
-| `6d82dcfb7a` | j'apprends le français | zha-PRAHN luh frahn-SEH | I'm learning French |  |
-| `6b8de3fa21` | c'est ma première fois en France | say ma pruh-MYEHR fwa ahn frahns | it's my first time in France |  |
-| `546b7766d5` | vous êtes américain? | voo zet za-may-ree-KAN? | conversation: Are you American? |  |
-| `59472486be` | oui. j'habite en Amérique. et vous? | wee. zha-BEET ahn na-may-REEK. ay voo? | conversation: Yes. I live in America. And you? |  |
-| `41bf605cee` | je suis de Lyon. qu'est-ce que vous faites dans la vie? | zhuh swee duh lyohn. kes kuh voo fet dahn la vee? | conversation: I am from Lyon. What do you do for work? |  |
-| `3d52036834` | je travaille dans un bureau. j'apprends le français. | zhuh tra-VIE dahn zuhn bew-ROH. zha-PRAHN luh frahn-SEH. | conversation: I work in an office. I'm learning French. |  |
-| `d65f0ab7b0` | vous parlez très bien! | voo par-LAY treh byan! | conversation: You speak very well! |  |
-| `2ff1749012` | merci, vous êtes gentil! | mehr-SEE, voo zet zhahn-TEE! | conversation: Thank you, you're kind! |  |
+| `30b23a6a02` | ni isaha zingahe? | nee ee-sa-ha zeen-ga-heh? | what time is it? |  |
+| `e4e3443a0e` | ni isaha imwe | nee ee-sa-ha ee-mweh | it's seven o'clock (the first hour) |  |
+| `7cbacaa436` | ni isaha zibiri | nee ee-sa-ha zee-bee-ree | it's eight o'clock |  |
+| `a5b79dc442` | ni isaha zitatu | nee ee-sa-ha zee-ta-too | it's nine o'clock |  |
+| `698974953d` | ni isaha sita | nee ee-sa-ha see-ta | it's noon |  |
+| `8324c10169` | isaha zibiri n'igice | ee-sa-ha zee-bee-ree nee-ghee-cheh | half past eight |  |
+| `460a4efad0` | mu gitondo | moo ghee-ton-do | in the morning |  |
+| `c027f00586` | ku mugoroba | koo moo-go-ro-ba | in the evening |  |
+| `aae7e019a2` | mu ijoro | moo ee-jo-ro | at night |  |
+| `4125cdcc0b` | isaha | ee-sa-ha | an hour; a clock |  |
+| `1a17cc4d0e` | kare | ka-reh | early |  |
+| `cab64c0a34` | vuba | voo-ba | soon |  |
+| `159bac9494` | ni isaha imwe. | nee ee-sa-ha ee-mweh. | conversation: It's seven o'clock. |  |
+| `2eee7bb7fa` | ni kare! | nee ka-reh! | conversation: It's early! |  |
+| `590705de5f` | ego. tuzogenda mu rusengero isaha zitatu. | eh-go. too-zo-ghen-da moo roo-sen-gheh-ro ee-sa-ha zee-ta-too. | conversation: Yes. We'll go to church at nine. |  |
+| `e22918a73a` | isaha zitatu? ni vyiza. | ee-sa-ha zee-ta-too? nee vyee-za. | conversation: At nine? Good. |  |
+| `d8cafdbc97` | ngwino vuba! | ngwee-no voo-ba! | conversation: Come soon! |  |
+| `149bbe6b7d` | ego, ndaje! | eh-go, nda-jeh! | conversation: Yes, I'm coming! |  |
 
-## Unit 15 · Family
+## Unit 15 · Weather
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `dad97d3b42` | ma femme | ma fam | my wife |  |
-| `89a1f0e87d` | mon mari | mohn ma-REE | my husband |  |
-| `950cb0fed9` | tu as des enfants? | tew a day zahn-FAHN? | do you have children? |  |
-| `5287865af9` | j'ai deux enfants | zhay duh zahn-FAHN | I have two children |  |
-| `73f670ce9e` | mon fils | mohn fees | my son |  |
-| `edbbc8c693` | ma fille | ma feey | my daughter |  |
-| `29d2a04ccc` | ma mère | ma mehr | my mother |  |
-| `b4cb14866e` | mon père | mohn pehr | my father |  |
-| `6f76f2d2af` | mon frère | mohn frehr | my brother |  |
-| `a89bcd18e3` | ma sœur | ma suhr | my sister |  |
-| `bd2ebb1c53` | mes parents | may pa-RAHN | my parents |  |
-| `25428dacca` | les grands-parents | lay grahn-pa-RAHN | the grandparents |  |
-| `4dfd6265ca` | c'est ma famille | say ma fa-MEEY | this is my family |  |
-| `e6b3bcb7a9` | c'est ma famille. | say ma fa-MEEY. | conversation: This is my family. |  |
-| `539f8c8bf9` | oh, c'est génial! qui est-ce? | oh, say zhay-NYAL! kee es? | conversation: Oh, that's great! Who is it? |  |
-| `ab217fa018` | c'est mon frère. et voilà mes parents. | say mohn frehr. ay vwa-LA may pa-RAHN. | conversation: That's my brother. And here are my parents. |  |
-| `0359536954` | oui, deux: un fils et une fille. et toi? | wee, duh: uhn fees ay ewn feey. ay twa? | conversation: Yes, two: a son and a daughter. And you? |  |
-| `037457ae69` | pas encore. je suis mariée. | pa zahn-KOR. zhuh swee ma-RYAY. | conversation: Not yet. I'm married. |  |
+| `42063ff3ae` | harashushe | ha-ra-shoo-sheh | it's hot |  |
+| `1678a484a0` | hari imbeho | ha-ree eem-beh-ho | it's cold |  |
+| `5b09b49af0` | hari imbeho nyinshi | ha-ree eem-beh-ho nyeen-shee | it's very cold |  |
+| `a9847bf693` | imvura iraguye | eem-voo-ra ee-ra-goo-yeh | it's raining |  |
+| `13bbaf0508` | imvura | eem-voo-ra | rain |  |
+| `9abbf7cb06` | izuba | ee-zoo-ba | the sun |  |
+| `2cc8ae3f93` | hari izuba | ha-ree ee-zoo-ba | it's sunny |  |
+| `b01c3eb3d2` | hari umuyaga | ha-ree oo-moo-ya-ga | it's windy |  |
+| `205a9970ce` | ijuru | ee-joo-roo | the sky |  |
+| `2ad1ba8571` | ni umusi mwiza | nee oo-moo-see mwee-za | it's a beautiful day |  |
+| `f19ac4369e` | mwiriwe! hari imbeho uyu musi. | mwee-ree-weh! ha-ree eem-beh-ho oo-yoo moo-see. | conversation: Good afternoon! It's cold today. |  |
+| `750f75511a` | ego, hari imbeho nyinshi. | eh-go, ha-ree eem-beh-ho nyeen-shee. | conversation: Yes, it's very cold. |  |
+| `e78af39134` | imvura iraguye! | eem-voo-ra ee-ra-goo-yeh! | conversation: It's raining! |  |
+| `2e7aee206f` | koko! ngiye i muhira. | ko-ko! nghee-yeh ee moo-hee-ra. | conversation: True! I'm going home. |  |
+| `102ee32a90` | genda neza! | ghen-da neh-za! | conversation: Go well! |  |
 
-## Unit 16 · Free time
+## Unit 16 · Feelings
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `bda44a6dc3` | qu'est-ce que tu aimes faire? | kes kuh tew em fehr? | what do you like to do? |  |
-| `6c6114facc` | j'aime lire | zhem leer | I like reading |  |
-| `9c8ef48e99` | j'aime cuisiner | zhem kwee-zee-NAY | I like cooking |  |
-| `153ba19ff7` | j'aime le foot | zhem luh foot | I like soccer |  |
-| `e01d1afb31` | on prend l'apéro? | ohn prahn la-pay-ROH? | shall we have a drink before dinner? |  |
-| `f03c2d982d` | on va au cinéma? | ohn va oh see-nay-MA? | shall we go to the movies? |  |
-| `6fbdf268de` | avec plaisir | a-VEK pleh-ZEER | I'd love to, gladly |  |
-| `0959bf9924` | je ne peux pas ce soir | zhuh nuh puh pa suh swar | I can't tonight |  |
-| `ef41172a3c` | on va se promener | ohn va suh prom-NAY | let's go for a walk |  |
-| `afa7ede997` | on regarde le match? | ohn ruh-GARD luh match? | shall we watch the match? |  |
-| `e113bf8b29` | on va au cinéma ce soir? | ohn va oh see-nay-MA suh swar? | conversation: Shall we go to the movies tonight? |  |
-| `edbfb24db8` | je ne peux pas ce soir. demain? | zhuh nuh puh pa suh swar. duh-MAN? | conversation: I can't tonight. Tomorrow? |  |
-| `361e9eeb12` | d'accord. et après, on prend l'apéro? | da-KOR. ay a-PREH, ohn prahn la-pay-ROH? | conversation: Okay. And after, shall we have a drink? |  |
-| `f42f58c378` | avec plaisir! | a-VEK pleh-ZEER! | conversation: I'd love to! |  |
-| `d0a39c09d5` | tu aimes le foot? il y a un match demain. | tew em luh foot? eel ee a uhn match duh-MAN. | conversation: Do you like soccer? There's a match tomorrow. |  |
-| `12b86c61c1` | non, je préfère le cinéma. | nohn, zhuh pray-FEHR luh see-nay-MA. | conversation: No, I prefer the movies. |  |
+| `7d8b584ec5` | ndarushe | nda-roo-sheh | I'm tired |  |
+| `10fde42751` | ndarushe cane | nda-roo-sheh cha-neh | I'm very tired |  |
+| `e8177ab161` | mfise ubwoba | mfee-seh oo-bwo-ba | I'm afraid |  |
+| `5287cc3152` | ndababaye | nda-ba-ba-yeh | I'm sad |  |
+| `06adaa880f` | ndakumbuye umuryango wanje | nda-koom-boo-yeh oo-moo-ryan-go wan-jeh | I miss my family |  |
+| `cc3f4a86a6` | nagukumbuye | na-goo-koom-boo-yeh | I missed you |  |
+| `839da810d1` | urakomeye? | oo-ra-ko-meh-yeh? | are you well? are you strong? |  |
+| `eb0b3c8348` | ndakomeye | nda-ko-meh-yeh | I'm well, I'm strong |  |
+| `dadf9b73b2` | ndanezerewe kukubona | nda-neh-zeh-reh-weh koo-koo-bo-na | I'm happy to see you |  |
+| `8094441dd0` | ntugire ubwoba | ntoo-ghee-reh oo-bwo-ba | don't worry |  |
+| `ff4fdaebad` | amahoro! urakomeye? | a-ma-ho-ro! oo-ra-ko-meh-yeh? | conversation: Hello! Are you well? |  |
+| `05d74833e6` | ndakomeye! nagukumbuye! | nda-ko-meh-yeh! na-goo-koom-boo-yeh! | conversation: I'm well! I missed you! |  |
+| `1d57a54a5f` | nanje nagukumbuye. umeze gute? | nan-jeh na-goo-koom-boo-yeh. oo-meh-zeh goo-teh? | conversation: I missed you too. How are you? |  |
+| `b5d842123e` | ndarushe gato, ariko ndanezerewe kukubona. | nda-roo-sheh ga-to, a-ree-ko nda-neh-zeh-reh-weh koo-koo-bo-na. | conversation: I'm a little tired, but I'm happy to see you. |  |
+| `daa56eb4a1` | mfise akazi kenshi. | mfee-seh a-ka-zee ken-shee. | conversation: I have a lot of work. |  |
+| `24651fa842` | ntugire ubwoba. icara! | ntoo-ghee-reh oo-bwo-ba. ee-cha-ra! | conversation: Don't worry. Sit down! |  |
 
-## Unit 17 · Days
+## Unit 17 · Health
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `6df9469562` | aujourd'hui | oh-zhoor-DWEE | today |  |
-| `6a7d17c858` | demain | duh-MAN | tomorrow |  |
-| `00cc01ace9` | hier | yehr | yesterday |  |
-| `de23adaa61` | lundi | luhn-DEE | Monday |  |
-| `912a883ea5` | mardi | mar-DEE | Tuesday |  |
-| `a6bbc9bcd5` | mercredi | mehr-kruh-DEE | Wednesday |  |
-| `86bdcfaadb` | jeudi | zhuh-DEE | Thursday |  |
-| `851996c0dc` | vendredi | vahn-druh-DEE | Friday |  |
-| `785ee49b7e` | samedi | sam-DEE | Saturday |  |
-| `786dc31c2e` | dimanche | dee-MAHNSH | Sunday |  |
-| `91bdb4d2eb` | le week-end | luh wee-KEND | the weekend |  |
-| `e502c20e2d` | à lundi | a luhn-DEE | see you on Monday |  |
-| `c90aaf2e5f` | on est quel jour aujourd'hui? | oh neh kel zhoor oh-zhoor-DWEE? | what day is it today? |  |
-| `6ee905c759` | aujourd'hui, c'est mercredi. | oh-zhoor-DWEE, say mehr-kruh-DEE. | conversation: Today it's Wednesday. |  |
-| `db11d64383` | tu as le temps demain? | tew a luh tahn duh-MAN? | conversation: Do you have time tomorrow? |  |
-| `bc067d52bf` | demain, non. vendredi? | duh-MAN, nohn. vahn-druh-DEE? | conversation: Tomorrow, no. Friday? |  |
-| `b0efdbd0a3` | vendredi, je ne peux pas. lundi? | vahn-druh-DEE, zhuh nuh puh pa. luhn-DEE? | conversation: Friday I can't. Monday? |  |
-| `e5eb64ed34` | d'accord. bon week-end, et à lundi! | da-KOR. bohn wee-KEND, ay a luhn-DEE! | conversation: Okay. Have a good weekend, and see you Monday! |  |
+| `366f212862` | ndarwaye | nda-rwa-yeh | I'm sick |  |
+| `abbd1fd6e0` | ndwaye umutwe | ndwa-yeh oo-moo-tweh | I have a headache |  |
+| `dbb8349f1a` | ndwaye inda | ndwa-yeh een-da | I have a stomach ache |  |
+| `d170efd8ad` | ndakeneye umuganga | nda-keh-neh-yeh oo-moo-gan-ga | I need a doctor |  |
+| `a6ef0e5b59` | umuganga | oo-moo-gan-ga | doctor |  |
+| `bfdf1ec8ec` | umuti | oo-moo-tee | medicine |  |
+| `d822dced5f` | ibitaro biri he? | ee-bee-ta-ro bee-ree heh? | where is the hospital? |  |
+| `9a0d44d973` | inyonko | ee-nyon-ko | malaria, fever |  |
+| `94dcbab178` | ukire vuba | oo-kee-reh voo-ba | get well soon |  |
+| `3e23b5297b` | ubu meze neza | oo-boo meh-zeh neh-za | I'm better now |  |
+| `4f728f869d` | ndarwaye. ndwaye umutwe. | nda-rwa-yeh. ndwa-yeh oo-moo-tweh. | conversation: I'm sick. I have a headache. |  |
+| `cd432adf78` | ufise inyonko? | oo-fee-seh ee-nyon-ko? | conversation: Do you have malaria? |  |
+| `ea5b93a1ee` | sinzi. ndakeneye umuganga. | seen-zee. nda-keh-neh-yeh oo-moo-gan-ga. | conversation: I don't know. I need a doctor. |  |
+| `3a388d10e2` | ibitaro biri hafi. ngwino! | ee-bee-ta-ro bee-ree ha-fee. ngwee-no! | conversation: The hospital is near. Come! |  |
+| `3bdee4d42b` | urakoze cane. | oo-ra-ko-zeh cha-neh. | conversation: Thank you very much. |  |
+| `d47bd58478` | ntaco. ukire vuba! | nta-cho. oo-kee-reh voo-ba! | conversation: It's nothing. Get well soon! |  |
 
-## Unit 18 · Telling the time
+## Unit 18 · On the phone
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `f2a0fce654` | quelle heure est-il? | ke LUHR eh-TEEL? | what time is it? |  |
-| `2891772a12` | il est une heure | ee leh tew NUHR | it's one o'clock |  |
-| `de157dfc48` | il est deux heures | ee leh duh ZUHR | it's two o'clock |  |
-| `350c61506e` | il est trois heures et demie | ee leh trwa ZUHR ay duh-MEE | it's half past three |  |
-| `cff6f3db24` | il est huit heures et quart | ee leh wee TUHR ay kar | it's a quarter past eight |  |
-| `64b6c77870` | à midi | a mee-DEE | at noon |  |
-| `2cbcf88949` | ce matin | suh ma-TAN | this morning |  |
-| `5f05d67ebf` | ce soir | suh swar | this evening, tonight |  |
-| `cb0223af4e` | tu es prêt? | tew eh preh? | are you ready? (to a man) |  |
-| `634deee0ca` | tu es prête? | tew eh pret? | are you ready? (to a woman) |  |
-| `6d19fc518d` | je suis en retard | zhuh swee zahn ruh-TAR | I'm late |  |
-| `33c5a49a1e` | on se retrouve à quelle heure? | ohn suh ruh-TROOV a ke LUHR? | what time shall we meet? |  |
-| `44ba51b1dc` | à huit heures | a wee TUHR | at eight o'clock |  |
-| `823f56e7ce` | à huit heures, ce soir? | a wee TUHR, suh swar? | conversation: At eight o'clock, tonight? |  |
-| `f687e7addc` | huit heures et demie? | wee TUHR ay duh-MEE? | conversation: Half past eight? |  |
-| `6a7a15b890` | d'accord. où? | da-KOR. oo? | conversation: Okay. Where? |  |
-| `302f9fa0b8` | au café, sur la place. | oh ka-FAY, sewr la plas. | conversation: At the café, on the square. |  |
-| `13b3c7eb2c` | parfait. et ne sois pas en retard! | par-FEH. ay nuh swa pa zahn ruh-TAR! | conversation: Perfect. And don't be late! |  |
+| `7590c3e7ac` | alo? | a-lo? | hello? (on the phone) |  |
+| `a8915e9113` | ni nde avuga? | nee ndeh a-voo-ga? | who's speaking? |  |
+| `7d60679f0d` | ni jewe, Eric | nee jeh-weh, eh-rich | it's me, Eric |  |
+| `0cf11b40b5` | sinkwumva | seen-kwoom-va | I can't hear you |  |
+| `8da5b86adb` | nzoguhamagara | nzo-goo-ha-ma-ga-ra | I'll call you |  |
+| `beb34c83c4` | umpamagare | oom-pa-ma-ga-reh | call me |  |
+| `eb30fc56cf` | uri he ubu? | oo-ree heh oo-boo? | where are you now? |  |
+| `77487e0156` | ndaje | nda-jeh | I'm coming |  |
+| `c0bcefde18` | untahirize bose | oon-ta-hee-ree-zeh bo-seh | greet everyone for me |  |
+| `0073758174` | tuzovugana hanyuma | too-zo-voo-ga-na ha-nyoo-ma | we'll talk later |  |
+| `5b7d602b64` | alo? ni nde avuga? | a-lo? nee ndeh a-voo-ga? | conversation: Hello? Who's speaking? |  |
+| `dca5064067` | ni jewe! uri he ubu? | nee jeh-weh! oo-ree heh oo-boo? | conversation: It's me! Where are you now? |  |
+| `705aac4268` | ndi i muhira. nawe? | ndee ee moo-hee-ra. na-weh? | conversation: I'm at home. And you? |  |
+| `16654aea3f` | ndi mu modoka. ndaje! | ndee moo mo-do-ka. nda-jeh! | conversation: I'm in the car. I'm coming! |  |
+| `0f30cc986f` | sinkwumva! | seen-kwoom-va! | conversation: I can't hear you! |  |
+| `1135f6af0d` | ndaje! nzoguhamagara. | nda-jeh! nzo-goo-ha-ma-ga-ra. | conversation: I'm coming! I'll call you. |  |
+| `f821206ae9` | ni vyiza. tuzovugana hanyuma. | nee vyee-za. too-zo-voo-ga-na ha-nyoo-ma. | conversation: Okay. We'll talk later. |  |
 
-## Unit 19 · Weather
+## Unit 19 · Faith
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `b3c9bce3a3` | quel temps fait-il? | kel tahn feh-TEEL? | what's the weather like? |  |
-| `c796912f30` | il fait chaud | eel feh shoh | it's hot |  |
-| `17fee01255` | il fait froid | eel feh frwa | it's cold |  |
-| `24f614ee81` | il pleut | eel pluh | it's raining |  |
-| `7c6bb82a53` | il y a du soleil | eel ee a dew so-LEY | it's sunny |  |
-| `628dbb7777` | c'est nuageux | say nwa-ZHUH | it's cloudy |  |
-| `60a7adb336` | il y a du vent | eel ee a dew vahn | it's windy |  |
-| `6bcb8ac75a` | il neige | eel nezh | it's snowing |  |
-| `5c3fa9a159` | quelle belle journée! | kel bel zhoor-NAY! | what a lovely day! |  |
-| `72f0f17574` | prends ton parapluie | prahn tohn pa-ra-PLWEE | take your umbrella |  |
-| `5ebb6310e4` | bonjour! quelle belle journée! | bohn-ZHOOR! kel bel zhoor-NAY! | conversation: Good morning! What a lovely day! |  |
-| `4c9b3d9c74` | oui, il y a du soleil. mais il fait froid. | wee, eel ee a dew so-LEY. meh eel feh frwa. | conversation: Yes, it's sunny. But it's cold. |  |
-| `db1a5ae9bf` | et il y a du vent. | ay eel ee a dew vahn. | conversation: And it's windy. |  |
-| `a4b2e7f41c` | demain, il pleut? | duh-MAN, eel pluh? | conversation: Is it raining tomorrow? |  |
-| `ae4fd09013` | oui, il pleuvra demain. prends ton parapluie! | wee, eel pluh-VRA duh-MAN. prahn tohn pa-ra-PLWEE! | conversation: Yes, it will rain tomorrow. Take your umbrella! |  |
-| `4723de955d` | merci! bonne journée! | mehr-SEE! bun zhoor-NAY! | conversation: Thanks! Have a good day! |  |
+| `2883f3f507` | Imana | ee-ma-na | God |  |
+| `b92ac68b29` | Imana ni nziza | ee-ma-na nee nzee-za | God is good |  |
+| `ccebb6ebfa` | Imana ishimwe | ee-ma-na ee-shee-mweh | praise God, thank God |  |
+| `3c4c512cf3` | Imana iguhezagire | ee-ma-na ee-goo-heh-za-ghee-reh | God bless you |  |
+| `30855e0d9c` | Imana iragukunda | ee-ma-na ee-ra-goo-koon-da | God loves you |  |
+| `32fa5b2045` | ndasenga | nda-sen-ga | I pray |  |
+| `e3caec371e` | ngiye mu rusengero | nghee-yeh moo roo-sen-gheh-ro | I'm going to church |  |
+| `689627566b` | nimuze dusenge | nee-moo-zeh doo-sen-gheh | let's pray |  |
+| `5b34d8ef2b` | amina | a-mee-na | amen |  |
+| `407429d4f8` | Yesu | yeh-soo | Jesus |  |
+| `880c35414e` | Bibiliya | bee-bee-lee-ya | the Bible |  |
+| `896c6ab4e5` | amahoro abe muri mwe | a-ma-ho-ro a-beh moo-ree mweh | peace be with you |  |
+| `0c14b29a7f` | amahoro! ugiye mu rusengero? | a-ma-ho-ro! oo-ghee-yeh moo roo-sen-gheh-ro? | conversation: Hello! Are you going to church? |  |
+| `068aaccdeb` | ego, ngiye mu rusengero. | eh-go, nghee-yeh moo roo-sen-gheh-ro. | conversation: Yes, I'm going to church. |  |
+| `02807f52d4` | kaze! Imana ishimwe. | ka-zeh! ee-ma-na ee-shee-mweh. | conversation: Welcome! Praise God. |  |
+| `1ba96cc2ed` | Imana ni nziza! | ee-ma-na nee nzee-za! | conversation: God is good! |  |
+| `cfcfa37adc` | nimuze dusenge. | nee-moo-zeh doo-sen-gheh. | conversation: Come, let's pray. |  |
+| `38811b26ec` | amina. | a-mee-na. | conversation: Amen. |  |
+| `55e798b87d` | Imana iguhezagire! | ee-ma-na ee-goo-heh-za-ghee-reh! | conversation: God bless you! |  |
+| `9edfe7b546` | nawe! | na-weh! | conversation: You too! |  |
 
-## Unit 20 · Feelings
+## Unit 20 · Reactions
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `918390c10a` | je suis fatiguée | zhuh swee fa-tee-GAY | I'm tired |  |
-| `02e160003a` | tu es fatigué? | tew eh fa-tee-GAY? | are you tired? (to a man) |  |
-| `7fc4aec1e1` | tu es fatiguée? | tew eh fa-tee-GAY? | are you tired? (to a woman) |  |
-| `883af3dca5` | je suis contente | zhuh swee kohn-TAHNT | I'm happy |  |
-| `3718051f76` | tu es content? | tew eh kohn-TAHN? | are you happy? (to a man) |  |
-| `8bc65f7ea4` | tu es contente? | tew eh kohn-TAHNT? | are you happy? (to a woman) |  |
-| `0aacc5b97b` | je suis triste | zhuh swee treest | I'm sad |  |
-| `e784db3e24` | je suis inquiète | zhuh swee zan-KYET | I'm worried |  |
-| `4af80ca4c0` | tu es inquiet? | tew eh zan-KYEH? | are you worried? (to a man) |  |
-| `a6ae5f769b` | tu es inquiète? | tew eh zan-KYET? | are you worried? (to a woman) |  |
-| `c4fb472849` | je m'ennuie | zhuh mahn-NWEE | I'm bored |  |
-| `304585f3fa` | j'ai hâte | zhay aht | I can't wait |  |
-| `25bdd9302f` | tout va bien? | too va byan? | is everything okay? |  |
-| `ffce3b7f08` | qu'est-ce qui ne va pas? | kes kee nuh va pa? | what's wrong? |  |
-| `4ebbb0f365` | ne t'inquiète pas | nuh tan-KYET pa | don't worry |  |
-| `ad6c90eeb0` | tu me manques | tew muh mahnk | I miss you |  |
-| `f82ae2d821` | tout va bien? qu'est-ce qui ne va pas? | too va byan? kes kee nuh va pa? | conversation: Is everything okay? What's wrong? |  |
-| `fa218e99e6` | je suis fatiguée, et un peu triste. | zhuh swee fa-tee-GAY, ay uhn puh treest. | conversation: I'm tired, and a bit sad. |  |
-| `6265695bce` | ma famille me manque. | ma fa-MEEY muh mahnk. | conversation: I miss my family. |  |
-| `cfa74c51bf` | ne t'inquiète pas. on prend un café? | nuh tan-KYET pa. ohn prahn tuhn ka-FAY? | conversation: Don't worry. Shall we have a coffee? |  |
-| `ab74a44270` | oui! merci, tu es gentil. | wee! mehr-SEE, tew eh zhahn-TEE. | conversation: Yes! Thank you, you're kind. |  |
+| `8847b716b0` | ni vyiza | nee vyee-za | that's good |  |
+| `6b808a5478` | ni vyo | nee vyo | that's right |  |
+| `977ed244ef` | si vyo | see vyo | that's not right |  |
+| `accdb04575` | ni ukuri? | nee oo-koo-ree? | really? is it true? |  |
+| `61c85e6db4` | ni ukuri | nee oo-koo-ree | it's true |  |
+| `f30907a3f0` | egome! | eh-go-meh! | yes indeed! (strong yes) |  |
+| `e6bdb8c21d` | oya, si jewe | o-ya, see jeh-weh | no, not me |  |
+| `79c6470480` | ndabizi | nda-bee-zee | I know |  |
+| `83c0f04d26` | birababaje | bee-ra-ba-ba-jeh | that's sad |  |
+| `5dac7c177b` | mfise akazi gashasha! | mfee-seh a-ka-zee ga-sha-sha! | conversation: I have a new job! |  |
+| `edc07b8d80` | ego, ni ukuri! | eh-go, nee oo-koo-ree! | conversation: Yes, it's true! |  |
+| `3767b46cd5` | ariko akazi kari i Gitega. | a-ree-ko a-ka-zee ka-ree ee ghee-teh-ga. | conversation: But the job is in Gitega. |  |
+| `6ff47a2d1e` | i Gitega? ni kure! | ee ghee-teh-ga? nee koo-reh! | conversation: In Gitega? That's far! |  |
+| `e1877357b0` | ni vyo, ariko ndanezerewe. | nee vyo, a-ree-ko nda-neh-zeh-reh-weh. | conversation: That's right, but I'm happy. |  |
+| `fec13bf20b` | Imana ishimwe! | ee-ma-na ee-shee-mweh! | conversation: Praise God! |  |
 
-## Unit 21 · Health
+## Unit 21 · Visiting a home
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `a14d2b38c0` | je ne me sens pas bien | zhuh nuh muh sahn pa byan | I don't feel well |  |
-| `312f828692` | j'ai mal à la tête | zhay mal a la tet | I have a headache |  |
-| `edc5726aee` | j'ai mal au ventre | zhay mal oh vahntr | I have a stomachache |  |
-| `9a7ed08beb` | j'ai besoin d'un médecin | zhay buh-ZWAN duhn mayd-SAN | I need a doctor |  |
-| `a8df7fd088` | où est la pharmacie? | oo eh la far-ma-SEE? | where is the pharmacy? |  |
-| `349741bc77` | appelez une ambulance! | a-PLAY ewn nahn-bew-LAHNS! | call an ambulance! |  |
-| `89d4c1ba61` | au secours! | oh suh-KOOR! | help! |  |
-| `a1f647319c` | je suis malade | zhuh swee ma-LAD | I'm sick |  |
-| `191b0eefaf` | j'ai de la fièvre | zhay duh la fyevr | I have a fever |  |
-| `01f670baca` | bon rétablissement! | bohn ray-ta-blees-MAHN! | get well soon! |  |
-| `ce64b6d8b7` | bonjour. je peux vous aider? | bohn-ZHOOR. zhuh puh voo zeh-DAY? | conversation: Hello. Can I help you? |  |
-| `9e804ff285` | bonjour. je ne me sens pas bien. | bohn-ZHOOR. zhuh nuh muh sahn pa byan. | conversation: Hello. I don't feel well. |  |
-| `aa891cc1e1` | j'ai mal à la tête, et j'ai de la fièvre. | zhay mal a la tet, ay zhay duh la fyevr. | conversation: I have a headache, and I have a fever. |  |
-| `25a955f936` | depuis quand? | duh-PWEE kahn? | conversation: Since when? |  |
-| `294edf8562` | depuis hier. | duh-PWEE yehr. | conversation: Since yesterday. |  |
-| `6c315d671b` | voilà. deux fois par jour. et bon rétablissement! | vwa-LA. duh fwa par zhoor. ay bohn ray-ta-blees-MAHN! | conversation: Here you are. Twice a day. And get well soon! |  |
+| `7f1cf1906f` | ngwino | ngwee-no | come here |  |
+| `e905165113` | injira | een-jee-ra | come in |  |
+| `b6c3b7cabd` | icara | ee-cha-ra | sit down |  |
+| `d79d54046d` | intebe | een-teh-beh | chair, stool |  |
+| `af98cd488d` | icumba | ee-choom-ba | room |  |
+| `31701a18da` | uburiri | oo-boo-ree-ree | bed |  |
+| `7110646e80` | urugi | oo-roo-ghee | door |  |
+| `3af4aa1d51` | ameza | a-meh-za | table |  |
+| `fa52150e90` | ndakuzanira amazi | nda-koo-za-nee-ra a-ma-zee | I'll bring you water |  |
+| `9adf280b41` | ngiye kuryama | nghee-yeh koo-rya-ma | I'm going to sleep |  |
+| `8f62ab4b36` | waraye neza? | wa-ra-yeh neh-za? | did you sleep well? |  |
+| `9ae842096a` | naraye neza | na-ra-yeh neh-za | I slept well |  |
+| `4ad0258b48` | kaze! injira. | ka-zeh! een-jee-ra. | conversation: Welcome! Come in. |  |
+| `50d874d69d` | urakoze. amahoro! | oo-ra-ko-zeh. a-ma-ho-ro! | conversation: Thank you. Hello! |  |
+| `82d5b30b34` | icara hano. | ee-cha-ra ha-no. | conversation: Sit here. |  |
+| `995c224b7e` | inzu yawe ni nziza! | een-zoo ya-weh nee nzee-za! | conversation: Your house is beautiful! |  |
+| `6d8c4d7541` | urakoze. ufise inyota? | oo-ra-ko-zeh. oo-fee-seh ee-nyo-ta? | conversation: Thank you. Are you thirsty? |  |
+| `55e1962273` | ego, gato. | eh-go, ga-to. | conversation: Yes, a little. |  |
+| `ff8a3b7d73` | ndakuzanira amazi. | nda-koo-za-nee-ra a-ma-zee. | conversation: I'll bring you water. |  |
 
-## Unit 22 · On the phone
+## Unit 22 · Burundi
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `46c4a4ea83` | allô? | a-LOH? | hello? (on the phone) |  |
-| `ded12c1a46` | c'est de la part de qui? | say duh la par duh kee? | who's calling? |  |
-| `ccab737c2a` | c'est moi | say mwa | it's me |  |
-| `418e3f29a2` | je ne t'entends pas | zhuh nuh tahn-TAHN pa | I can't hear you |  |
-| `5cb71041e5` | je te rappelle plus tard | zhuh tuh ra-PEL plew tar | I'll call you back later |  |
-| `c120199f94` | envoie-moi un texto | ahn-vwa-MWA uhn tek-STOH | send me a text |  |
-| `faccc5d50a` | je t'écris sur WhatsApp | zhuh tay-KREE sewr wat-SAP | I'll write to you on WhatsApp |  |
-| `1e0d4e9744` | je n'ai plus de batterie | zhuh neh plew duh ba-TREE | my battery is dead |  |
-| `87cce89d54` | à bientôt! | a byan-TOH! | talk soon! see you soon! |  |
-| `832d03066b` | salut! c'est moi. tu m'entends? | sa-LEW! say mwa. tew mahn-TAHN? | conversation: Hi! It's me. Can you hear me? |  |
-| `fc4d10595a` | c'est de la part de qui? je ne t'entends pas. | say duh la par duh kee? zhuh nuh tahn-TAHN pa. | conversation: Who's calling? I can't hear you. |  |
-| `7ddd36cdb7` | c'est moi, ton amie! | say mwa, toh na-MEE! | conversation: It's me, your friend! |  |
-| `61c0cf1821` | ah, pardon! je n'ai plus de batterie. je te rappelle plus tard. | a, par-DOHN! zhuh neh plew duh ba-TREE. zhuh tuh ra-PEL plew tar. | conversation: Ah, sorry! My battery is dead. I'll call you back later. |  |
-| `ad24da6ab6` | mieux: envoie-moi un texto sur WhatsApp. | myuh: ahn-vwa-MWA uhn tek-STOH sewr wat-SAP. | conversation: Better: send me a text on WhatsApp. |  |
-| `3ad7927bae` | d'accord. à bientôt! | da-KOR. a byan-TOH! | conversation: Okay. Talk soon! |  |
+| `87354f522b` | Uburundi | oo-boo-roon-dee | Burundi |  |
+| `c40315a8f7` | mu Burundi | moo boo-roon-dee | in Burundi |  |
+| `31ae67f472` | ikirundi | ee-kee-roon-dee | the Kirundi language |  |
+| `c941161bea` | abarundi | a-ba-roon-dee | Burundians, the people of Burundi |  |
+| `fd22396266` | igihugu | ee-ghee-hoo-goo | country |  |
+| `09158db343` | umusozi | oo-moo-so-zee | hill |  |
+| `cd270c354e` | Uburundi ni igihugu c'imisozi | oo-boo-roon-dee nee ee-ghee-hoo-goo chee-mee-so-zee | Burundi is a country of hills |  |
+| `3470f41eb4` | ikiyaga | ee-kee-ya-ga | lake |  |
+| `57bc327544` | inka | een-ka | cow |  |
+| `fb5c52b676` | ingoma | een-go-ma | drum |  |
+| `d9c2ac76c7` | Uburundi ni bwiza | oo-boo-roon-dee nee bwee-za | Burundi is beautiful |  |
+| `8ec4cb370e` | ni ubwa mbere uri mu Burundi? | nee oo-bwa mbeh-reh oo-ree moo boo-roon-dee? | conversation: Is it your first time in Burundi? |  |
+| `00630c6db8` | ego, ni ubwa mbere. | eh-go, nee oo-bwa mbeh-reh. | conversation: Yes, it's the first time. |  |
+| `537722cc8c` | Uburundi ni bwiza? | oo-boo-roon-dee nee bwee-za? | conversation: Is Burundi beautiful? |  |
+| `20ef6cf7b1` | ego cane! ni igihugu c'imisozi. | eh-go cha-neh! nee ee-ghee-hoo-goo chee-mee-so-zee. | conversation: Very! It's a country of hills. |  |
+| `751f641ea4` | wagiye ku kiyaga? | wa-ghee-yeh koo kee-ya-ga? | conversation: Did you go to the lake? |  |
+| `24bc0c6c6e` | oya. nzoja ejo. | o-ya. nzo-ja eh-jo. | conversation: No. I'll go tomorrow. |  |
+| `aa1bad0253` | ni vyiza. uzoja i Gitega? | nee vyee-za. oo-zo-ja ee ghee-teh-ga? | conversation: Good. Will you go to Gitega? |  |
+| `b7147a7a27` | sinzi. ndashaka kubona ingoma! | seen-zee. nda-sha-ka koo-bo-na een-go-ma! | conversation: I don't know. I want to see the drums! |  |
 
-## Unit 23 · Holidays and celebrations
+## Unit 23 · Describing things
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `a9e0effa6e` | joyeux Noël | zhwa-YUH no-EL | merry Christmas |  |
-| `fc1098b029` | bonne année | bo na-NAY | happy new year |  |
-| `4a60bc934d` | joyeuses Pâques | zhwa-YUHZ pahk | happy Easter |  |
-| `c71d4f7197` | joyeux anniversaire | zhwa-yuh za-nee-vehr-SEHR | happy birthday |  |
-| `33eaaea643` | meilleurs vœux! | meh-YUHR vuh! | best wishes! (for the new year) |  |
-| `fa9c43fad1` | santé! | sahn-TAY! | cheers! |  |
-| `e864d59eb6` | félicitations! | fay-lee-see-ta-SYOHN! | congratulations! |  |
-| `f9c5e95769` | bonnes vacances! | bon va-KAHNS! | have a good vacation! |  |
-| `153512836b` | qu'est-ce que tu fais pour le quatorze juillet? | kes kuh tew feh poor luh ka-TORZ zhwee-YEH? | what are you doing for the fourteenth of July? |  |
-| `270f336f5d` | tu aimes la galette des rois? | tew em la ga-LET day rwa? | do you like the kings' cake? |  |
-| `6d5e208648` | qu'est-ce que tu fais pour Noël? | kes kuh tew feh poor no-EL? | conversation: What are you doing for Christmas? |  |
-| `b5b534dfb5` | je ne sais pas encore. | zhuh nuh seh pa zahn-KOR. | conversation: I don't know yet. |  |
-| `7c1d41ec8a` | tu veux venir chez nous? toute la famille sera là. | tew vuh vuh-NEER sheh noo? toot la fa-MEEY suh-RA la. | conversation: Do you want to come to our place? The whole family will be there. |  |
-| `00301ed007` | avec plaisir! merci beaucoup. | a-VEK pleh-ZEER! mehr-SEE boh-KOO. | conversation: Gladly! Thank you very much. |  |
-| `5260b344a2` | super! et en janvier, la galette des rois! | sew-PEHR! ay ahn zhahn-VYAY, la ga-LET day rwa! | conversation: Great! And in January, the kings' cake! |  |
-| `23d502ae8f` | génial! joyeux Noël! | zhay-NYAL! zhwa-YUH no-EL! | conversation: Great! Merry Christmas! |  |
+| `f0274a12f7` | inzu nini | een-zoo nee-nee | a big house |  |
+| `8e76b8b5a4` | inzu ntoya | een-zoo nto-ya | a small house |  |
+| `e344112f73` | inzu yawe ni nziza | een-zoo ya-weh nee nzee-za | your house is beautiful |  |
+| `2e3b0e9707` | umwana mwiza | oo-mwa-na mwee-za | a good child |  |
+| `5bbca38c1d` | ni bibi | nee bee-bee | it's bad |  |
+| `eb2dc941a5` | imodoka nshasha | ee-mo-do-ka nsha-sha | a new car |  |
+| `2d48365a27` | umugabo muremure | oo-moo-ga-bo moo-reh-moo-reh | a tall man |  |
+| `c3709ae05d` | abantu benshi | a-ban-too ben-shee | many people |  |
+| `37fd1b3adb` | abantu bake | a-ban-too ba-keh | a few people |  |
+| `80bf50b212` | umuntu | oo-moon-too | a person |  |
+| `19f93135e2` | abantu | a-ban-too | people |  |
+| `5a1e092bad` | ikintu; ibintu | ee-keen-too; ee-been-too | a thing; things |  |
+| `8e7f4b1fff` | iyi ni inzu yanje nshasha. | ee-yee nee een-zoo yan-jeh nsha-sha. | conversation: This is my new house. |  |
+| `4f8c704131` | ni nini cane! | nee nee-nee cha-neh! | conversation: It's very big! |  |
+| `8c6496b652` | ego, ni nini. | eh-go, nee nee-nee. | conversation: Yes, it's big. |  |
+| `b65e3dea5f` | inzu yawe ni nziza. | een-zoo ya-weh nee nzee-za. | conversation: Your house is beautiful. |  |
+| `02cc0d6b91` | urakoze. dufise abana benshi! | oo-ra-ko-zeh. doo-fee-seh a-ba-na ben-shee! | conversation: Thank you. We have many children! |  |
+| `06eb9b4fa3` | abana bangahe? | a-ba-na ban-ga-heh? | conversation: How many children? |  |
+| `7c921e2c7e` | batandatu! | ba-tan-da-too! | conversation: Six! |  |
 
-## Unit 24 · Faith
+## Unit 24 · Work and school
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `2cfb532b0c` | je vais à l'église le dimanche | zhuh veh a lay-GLEEZ luh dee-MAHNSH | I go to church on Sundays |  |
-| `08e8d2dbac` | le dimanche | luh dee-MAHNSH | part of: I go to church on Sundays |  |
-| `345e92cd2c` | que Dieu te bénisse | kuh dyuh tuh bay-NEES | God bless you |  |
-| `8311c2848d` | Dieu merci | dyuh mehr-SEE | thank God |  |
-| `8f8b09dbf5` | je vais prier pour toi | zhuh veh pree-YAY poor twa | I'll pray for you |  |
-| `51cd516121` | je crois en Dieu | zhuh krwa ahn dyuh | I believe in God |  |
-| `3996cc8724` | la messe est à quelle heure? | la mes eh ta ke LUHR? | what time is Mass? |  |
-| `7d7ba4a416` | je lis la Bible | zhuh lee la beebl | I read the Bible |  |
-| `e8a5d42b81` | si Dieu le veut | see dyuh luh vuh | God willing |  |
-| `0963b65662` | la paix soit avec toi | la peh swa ta-VEK twa | peace be with you |  |
-| `7ae32df5e8` | amen | a-MEN | amen |  |
-| `39dc1463f1` | vous venez souvent à la messe? | voo vuh-NAY soo-VAHN a la mes? | conversation: Do you often come to Mass? |  |
-| `bad8268057` | oui, je vais à l'église le dimanche. | wee, zhuh veh a lay-GLEEZ luh dee-MAHNSH. | conversation: Yes, I go to church on Sundays. |  |
-| `3707c0aeb5` | c'est bien. vous lisez la Bible? | say byan. voo lee-ZAY la beebl? | conversation: That is good. Do you read the Bible? |  |
-| `97652f7131` | oui, tous les jours. je crois en Dieu. | wee, too lay zhoor. zhuh krwa ahn dyuh. | conversation: Yes, every day. I believe in God. |  |
-| `59be68a452` | que Dieu vous bénisse. | kuh dyuh voo bay-NEES. | conversation: God bless you. |  |
-| `b48b481221` | merci. la paix soit avec vous. | mehr-SEE. la peh swa ta-VEK voo. | conversation: Thank you. Peace be with you. |  |
+| `c7ed612376` | ukora iki? | oo-ko-ra ee-kee? | what are you doing? |  |
+| `955e7a3a97` | akazi | a-ka-zee | work, a job |  |
+| `513cc0ce4a` | ndi umwigisha | ndee oo-mwee-ghee-sha | I'm a teacher |  |
+| `f734bd154a` | ndi umunyeshure | ndee oo-moo-nyeh-shoo-reh | I'm a student |  |
+| `4608daf87f` | ngiye ku kazi | nghee-yeh koo ka-zee | I'm going to work |  |
+| `8e452672bf` | mfise akazi kenshi | mfee-seh a-ka-zee ken-shee | I'm busy (I have a lot of work) |  |
+| `9811cb16b5` | ndakora cane | nda-ko-ra cha-neh | I work hard |  |
+| `992c737173` | umugenzi | oo-moo-ghen-zee | a friend |  |
+| `e04cdd46aa` | umugenzi wanje | oo-moo-ghen-zee wan-jeh | my friend |  |
+| `6ccbec623e` | ndasoma | nda-so-ma | I read |  |
+| `2ea2169323` | ndandika | ndan-dee-ka | I write |  |
+| `d6b5af8cef` | umurima | oo-moo-ree-ma | field, garden |  |
+| `6376b89766` | ndi umwigisha. nawe? | ndee oo-mwee-ghee-sha. na-weh? | conversation: I'm a teacher. And you? |  |
+| `753546ed0b` | ndi umunyeshure. | ndee oo-moo-nyeh-shoo-reh. | conversation: I'm a student. |  |
+| `0614bd60ae` | ni vyiza! ufise akazi kenshi? | nee vyee-za! oo-fee-seh a-ka-zee ken-shee? | conversation: Good! Do you have a lot of work? |  |
+| `b98849fda4` | ego, ndasoma cane. | eh-go, nda-so-ma cha-neh. | conversation: Yes, I read a lot. |  |
+| `ca6a91394a` | nanje ndasoma cane. | nan-jeh nda-so-ma cha-neh. | conversation: I read a lot too. |  |
+| `aaf818731f` | nkwiye kugenda. turabonana! | nkwee-yeh koo-ghen-da. too-ra-bo-na-na! | conversation: I have to go. See you! |  |
 
-## Unit 25 · Reactions
+## Unit 25 · What did you do?
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `7a9f6ea744` | c'est génial! | say zhay-NYAL! | that's great! |  |
-| `ea2e28cb09` | vraiment? | vreh-MAHN? | really? |  |
-| `c92fbd9113` | c'est dommage! | say do-MAZH! | what a shame! |  |
-| `7e03fa236b` | allez! | a-LAY! | come on! |  |
-| `9783b36b5e` | oh là là! | oh la LA! | oh dear! wow! |  |
-| `fc32db034e` | bien sûr! | byan sewr! | of course! |  |
-| `76eeffafdc` | pas possible! | pa po-SEEBL! | no way! impossible! |  |
-| `bac928b0b8` | exactement! | eg-zak-tuh-MAHN! | exactly! |  |
-| `8728e990f2` | tu es gentil! | tew eh zhahn-TEE! | you're kind! (to a man) |  |
-| `4bd6e0600c` | tu es gentille! | tew eh zhahn-TEEY! | you're kind! (to a woman) |  |
-| `82245163c0` | bof | bof | meh (with a shrug) |  |
-| `2ae2d7a328` | je n'y crois pas! | zhuh nee krwa pa! | I can't believe it! |  |
-| `32b83996f1` | j'ai une nouvelle: je vais à Montréal! | zhay ewn noo-VEL: zhuh veh a mohn-ray-AL! | conversation: I have news: I'm going to Montreal! |  |
-| `a2ec7b1bcb` | vraiment? c'est génial! | vreh-MAHN? say zhay-NYAL! | conversation: Really? That's great! |  |
-| `e08451c3c5` | oui, pour le travail. mais seulement trois jours. | wee, poor luh tra-VIE. meh suhl-MAHN trwa zhoor. | conversation: Yes, for work. But only three days. |  |
-| `58bc398978` | tu veux venir avec moi? | tew vuh vuh-NEER a-VEK mwa? | conversation: Do you want to come with me? |  |
-| `61314dd4bc` | pas possible! je dois travailler. | pa po-SEEBL! zhuh dwa tra-va-YAY. | conversation: No way! I have to work. |  |
-| `adc32798f7` | allez! bon, la prochaine fois. | a-LAY! bohn, la pro-SHEN fwa. | conversation: Come on! Well, next time. |  |
+| `92f384b191` | nariye | na-ree-yeh | I ate |  |
+| `3e0aeef09a` | wariye? | wa-ree-yeh? | have you eaten? |  |
+| `39bc3489e5` | nanyoye icayi | na-nyo-yeh ee-cha-yee | I drank tea |  |
+| `3489ca5fdb` | naguze umukate | na-goo-zeh oo-moo-ka-teh | I bought bread |  |
+| `9ec6678cd6` | nabonye umugenzi wanje | na-bo-nyeh oo-moo-ghen-zee wan-jeh | I saw my friend |  |
+| `5ea9cd7c4e` | nakoze cane | na-ko-zeh cha-neh | I worked a lot |  |
+| `444763dc36` | wavuze iki? | wa-voo-zeh ee-kee? | what did you say? |  |
+| `3a6da220e2` | wavuye he? | wa-voo-yeh heh? | where did you come from? |  |
+| `12fe47a5c1` | navuye ku kazi | na-voo-yeh koo ka-zee | I came from work |  |
+| `642a12ec63` | sinariye | see-na-ree-yeh | I didn't eat |  |
+| `fb52edff83` | sinabibonye | see-na-bee-bo-nyeh | I didn't see it |  |
+| `0c47242e70` | navuye ku kazi. | na-voo-yeh koo ka-zee. | conversation: I came from work. |  |
+| `048c56c6eb` | oya, sinariye. | o-ya, see-na-ree-yeh. | conversation: No, I didn't eat. |  |
+| `9463a748bf` | ushaka kurya? | oo-sha-ka koo-rya? | conversation: Do you want to eat? |  |
+| `e6eec7f23d` | ego! ariko naguze umukate. | eh-go! a-ree-ko na-goo-zeh oo-moo-ka-teh. | conversation: Yes! But I bought bread. |  |
+| `6a9e49ba4d` | ni vyiza. nanyoye icayi. urashaka icayi? | nee vyee-za. na-nyo-yeh ee-cha-yee. oo-ra-sha-ka ee-cha-yee? | conversation: Good. I drank tea. Do you want tea? |  |
+| `3afec21336` | ego, urakoze. | eh-go, oo-ra-ko-zeh. | conversation: Yes, thank you. |  |
 
-## Unit 26 · Around town
+## Unit 26 · Where did you go?
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `48121c4b4b` | où est le musée? | oo eh luh mew-ZAY? | where is the museum? |  |
-| `f3b7769b1e` | on va à la plage | ohn va a la plazh | let's go to the beach |  |
-| `d79522e678` | la vieille ville | la vyey veel | the old town |  |
-| `5a24e06b4e` | la cathédrale est magnifique | la ka-tay-DRAL eh ma-nyee-FEEK | the cathedral is magnificent |  |
-| `8708be2962` | il y a un supermarché près d'ici? | eel ee a uhn sew-pehr-mar-SHAY preh dee-SEE? | is there a supermarket nearby? |  |
-| `bf55805a63` | où est la boulangerie? | oo eh la boo-lahn-zhuh-REE? | where is the bakery? |  |
-| `fa1dee990d` | où est l'hôpital? | oo eh lo-pee-TAL? | where is the hospital? |  |
-| `53f17296a0` | tu connais un bon restaurant? | tew ko-NEH uhn bohn res-to-RAHN? | do you know a good restaurant? |  |
-| `1296683e1e` | la banque est fermée | la bahnk eh fehr-MAY | the bank is closed |  |
-| `9d517f352c` | ça vaut le coup | sa voh luh koo | it's worth it |  |
-| `247bb83ff4` | Paris est magnifique | pa-REE eh ma-nyee-FEEK | Paris is magnificent |  |
-| `513f43a452` | qu'est-ce que je dois voir ici? | kes kuh zhuh dwa vwar ee-SEE? | conversation: What should I see here? |  |
-| `a70a7c2e15` | la vieille ville! et la cathédrale est magnifique. | la vyey veel! ay la ka-tay-DRAL eh ma-nyee-FEEK. | conversation: The old town! And the cathedral is magnificent. |  |
-| `4a2c7646a1` | et le musée? | ay luh mew-ZAY? | conversation: And the museum? |  |
-| `0cf933a470` | ça vaut le coup. il est près de la place. | sa voh luh koo. ee leh preh duh la plas. | conversation: It's worth it. It's near the square. |  |
-| `6bf154723d` | oui, à côté de la boulangerie. c'est très bon! | wee, a koh-TAY duh la boo-lahn-zhuh-REE. say treh bohn! | conversation: Yes, next to the bakery. It's very good! |  |
+| `f02eeecf87` | wagiye he ejo? | wa-ghee-yeh heh eh-jo? | where did you go yesterday? |  |
+| `b8bd6f438d` | nagiye i Gitega | na-ghee-yeh ee ghee-teh-ga | I went to Gitega |  |
+| `f9f9a17f5f` | nashitse ejo | na-shee-tseh eh-jo | I arrived yesterday |  |
+| `cc87a67c9f` | nagarutse i muhira | na-ga-roo-tseh ee moo-hee-ra | I came back home |  |
+| `38816c4206` | twagiye hamwe | twa-ghee-yeh ha-mweh | we went together |  |
+| `d0438fe132` | sinagiye | see-na-ghee-yeh | I didn't go |  |
+| `9de4946050` | nagumye i muhira | na-goo-myeh ee moo-hee-ra | I stayed at home |  |
+| `ba2949c562` | imvura yaraguye | eem-voo-ra ya-ra-goo-yeh | it rained |  |
+| `9e416d24f9` | twahuriye ku isoko | twa-hoo-ree-yeh koo ee-so-ko | we met at the market |  |
+| `24c417f099` | nize vyinshi | nee-zeh vyeen-shee | I learned a lot |  |
+| `9ad731bed3` | nagiye i Gitega. | na-ghee-yeh ee ghee-teh-ga. | conversation: I went to Gitega. |  |
+| `24d1815446` | koko? wagiye na nde? | ko-ko? wa-ghee-yeh na ndeh? | conversation: Really? Who did you go with? |  |
+| `a473ba9e38` | twagiye hamwe n'umugenzi wanje. | twa-ghee-yeh ha-mweh noo-moo-ghen-zee wan-jeh. | conversation: We went together, my friend and I. |  |
+| `c9b30864f0` | nanje nagumye i muhira. | nan-jeh na-goo-myeh ee moo-hee-ra. | conversation: I stayed at home. |  |
+| `63b62dfefa` | imvura yaraguye! | eem-voo-ra ya-ra-goo-yeh! | conversation: It rained! |  |
+| `47938cce76` | ni vyo! i Gitega hari izuba. | nee vyo! ee ghee-teh-ga ha-ree ee-zoo-ba. | conversation: True! In Gitega it was sunny. |  |
 
-## Unit 27 · Problems
+## Unit 27 · Plans
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `b6598ac571` | on m'a volé mon portefeuille | ohn ma vo-LAY mohn port-FUHY | my wallet was stolen |  |
-| `8826994c11` | j'ai perdu mes clés | zhay pehr-DEW may klay | I've lost my keys |  |
-| `8bca295b93` | ça ne marche pas | sa nuh marsh pa | it doesn't work |  |
-| `5b7801911b` | il y a un problème | eel ee a uhn pro-BLEM | there's a problem |  |
-| `42f42f070b` | appelez la police! | a-PLAY la po-LEES! | call the police! |  |
-| `b6cbc81376` | vous pouvez m'aider? | voo poo-VAY meh-DAY? | can you help me? (polite) |  |
-| `0f797faa37` | je me suis trompée | zhuh muh swee trohn-PAY | I made a mistake |  |
-| `06c934e59e` | c'est ma faute | say ma foht | it's my fault |  |
-| `7a8a3aecde` | ce n'est pas ta faute | suh neh pa ta foht | it's not your fault |  |
-| `53376dba7e` | pas de problème | pa duh pro-BLEM | no problem |  |
-| `976b33ed0f` | bonjour. il y a un problème. | bohn-ZHOOR. eel ee a uhn pro-BLEM. | conversation: Hello. There's a problem. |  |
-| `9524634539` | qu'est-ce qui s'est passé? | kes kee seh pa-SAY? | conversation: What happened? |  |
-| `2d1e2b9039` | on m'a volé mon portefeuille, dans le métro. | ohn ma vo-LAY mohn port-FUHY, dahn luh may-TROH. | conversation: My wallet was stolen, in the metro. |  |
-| `5f70e785a3` | c'était quand? | say-TEH kahn? | conversation: When was it? |  |
-| `0a3153e17e` | ce matin. vous pouvez m'aider? | suh ma-TAN. voo poo-VAY meh-DAY? | conversation: This morning. Can you help me? |  |
-| `651b91e753` | bien sûr. ce n'est pas votre faute. | byan sewr. suh neh pa votr foht. | conversation: Of course. It's not your fault. |  |
+| `42d34615b0` | nzoza ejo | nzo-za eh-jo | I'll come tomorrow |  |
+| `82bc5bcf70` | nzoja ku kiyaga | nzo-ja koo kee-ya-ga | I'll go to the lake |  |
+| `925c607ed0` | uzogaruka ryari? | oo-zo-ga-roo-ka rya-ree? | when will you come back? |  |
+| `9568ba59d4` | nzogaruka ku wa gatanu | nzo-ga-roo-ka koo wa ga-ta-noo | I'll come back on Friday |  |
+| `c71075d243` | uzokora iki ejo? | oo-zo-ko-ra ee-kee eh-jo? | what will you do tomorrow? |  |
+| `0009cddd81` | nzogusura | nzo-goo-soo-ra | I'll visit you |  |
+| `be5ee4e499` | nzokora ejo | nzo-ko-ra eh-jo | I'll work tomorrow |  |
+| `d875888445` | sinzoza | seen-zo-za | I won't come |  |
+| `a544c832c6` | tuzosubira tubonane | too-zo-soo-bee-ra too-bo-na-neh | we'll see each other again |  |
+| `ba0e3e3665` | nzogaruka umwaka uza | nzo-ga-roo-ka oo-mwa-ka oo-za | I'll come back next year |  |
+| `9c4af10b6f` | nzoja ku kiyaga. | nzo-ja koo kee-ya-ga. | conversation: I'll go to the lake. |  |
+| `2d81c5c52e` | nzogaruka ku wa gatanu. | nzo-ga-roo-ka koo wa ga-ta-noo. | conversation: I'll come back on Friday. |  |
+| `8ff7ed7776` | ku wa gatandatu nzogusura. | koo wa ga-tan-da-too nzo-goo-soo-ra. | conversation: On Saturday I'll visit you. |  |
+| `e01e4a538f` | tuzobonana ku wa gatandatu! | too-zo-bo-na-na koo wa ga-tan-da-too! | conversation: See you on Saturday! |  |
 
-## Unit 28 · Opinions
+## Unit 28 · Want to, have to, can
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `65d4b36e72` | à mon avis | a moh na-VEE | in my opinion |  |
-| `8180659644` | je pense que oui | zhuh pahns kuh wee | I think so |  |
-| `f2087624b0` | je ne pense pas | zhuh nuh pahns pa | I don't think so |  |
-| `9a2a6d6f39` | qu'est-ce que tu en penses? | kes kuh tew ahn pahns? | what do you think of it? |  |
-| `c46d5fc78f` | tu as raison | tew a reh-ZOHN | you're right |  |
-| `8b03e964ad` | je ne suis pas d'accord | zhuh nuh swee pa da-KOR | I don't agree |  |
-| `ccae7b642a` | je n'aime pas ça | zhuh nem pa sa | I don't like that |  |
-| `88ab3588d1` | je préfère la mer | zhuh pray-FEHR la mehr | I prefer the sea |  |
-| `1ef9c46baf` | c'est intéressant | say tan-tay-reh-SAHN | it's interesting |  |
-| `6bfb7366c8` | c'est mieux | say myuh | it's better |  |
-| `fab31d0ec9` | on va à la montagne cet été? | ohn va a la mohn-TANY seh tay-TAY? | conversation: Shall we go to the mountains this summer? |  |
-| `8d036fc336` | à mon avis, la mer, c'est mieux. | a moh na-VEE, la mehr, say myuh. | conversation: In my opinion, the sea is better. |  |
-| `a3530ccf07` | je ne suis pas d'accord. la montagne, c'est plus intéressant. | zhuh nuh swee pa da-KOR. la mohn-TANY, say plew zan-tay-reh-SAHN. | conversation: I don't agree. The mountains are more interesting. |  |
-| `c47494dc47` | tu as raison, mais je préfère la mer. | tew a reh-ZOHN, meh zhuh pray-FEHR la mehr. | conversation: You are right, but I prefer the sea. |  |
-| `1682bce29a` | bon, alors: une semaine à la mer, une semaine à la montagne! | bohn, a-LOR: ewn suh-MEN a la mehr, ewn suh-MEN a la mohn-TANY! | conversation: Well then: a week at the sea, a week in the mountains! |  |
+| `e01f3c24c5` | ndashaka kwiga ikirundi | nda-sha-ka kwee-ga ee-kee-roon-dee | I want to learn Kirundi |  |
+| `14f3276b5e` | ndashaka kugenda | nda-sha-ka koo-ghen-da | I want to go |  |
+| `e84a624ee4` | nkwiye kugenda | nkwee-yeh koo-ghen-da | I have to go |  |
+| `552c39f6a9` | ndakunda gusoma | nda-koon-da goo-so-ma | I like to read |  |
+| `6429c2fa40` | ndakunda kuririmba | nda-koon-da koo-ree-reem-ba | I like to sing |  |
+| `1c4dbb30ed` | urashobora kuza? | oo-ra-sho-bo-ra koo-za? | can you come? |  |
+| `77292019c2` | ndashobora kuvuga buhoro buhoro | nda-sho-bo-ra koo-voo-ga boo-ho-ro boo-ho-ro | I can speak a little |  |
+| `3d6e8009c0` | ndashaka kuruhuka | nda-sha-ka koo-roo-hoo-ka | I want to rest |  |
+| `78b10cd864` | ndatangura gukora | nda-tan-goo-ra goo-ko-ra | I start working |  |
+| `9cdf1e8264` | nzogufasha guteka | nzo-goo-fa-sha goo-teh-ka | I'll help you cook |  |
+| `25596fc7bc` | urashaka kwiga ikirundi? | oo-ra-sha-ka kwee-ga ee-kee-roon-dee? | conversation: Do you want to learn Kirundi? |  |
+| `79d371d2af` | ego! ndashaka kwiga ikirundi. | eh-go! nda-sha-ka kwee-ga ee-kee-roon-dee. | conversation: Yes! I want to learn Kirundi. |  |
+| `fcd8250d3e` | urashobora kuza ejo? | oo-ra-sho-bo-ra koo-za eh-jo? | conversation: Can you come tomorrow? |  |
+| `2ae7fa287c` | ego. ndakunda gusoma, kandi ndakunda kuririmba. | eh-go. nda-koon-da goo-so-ma, kan-dee nda-koon-da koo-ree-reem-ba. | conversation: Yes. I like to read, and I like to sing. |  |
+| `fca440890e` | ni vyiza! tuzoririmba hamwe. | nee vyee-za! too-zo-ree-reem-ba ha-mweh. | conversation: Good! We'll sing together. |  |
+| `3033f097cd` | ubu nkwiye kugenda. | oo-boo nkwee-yeh koo-ghen-da. | conversation: Now I have to go. |  |
+| `f6e7ee0263` | ni vyiza. tuzobonana ejo! | nee vyee-za. too-zo-bo-na-na eh-jo! | conversation: Okay. See you tomorrow! |  |
 
-## Unit 29 · What did you do?
+## Unit 29 · But, because, or
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `03ee4794c8` | j'ai mangé | zhay mahn-ZHAY | I ate, I've eaten |  |
-| `c5df0d08de` | tu as mangé? | tew a mahn-ZHAY? | have you eaten? |  |
-| `4b5ee9ba82` | j'ai travaillé hier | zhay tra-va-YAY yehr | I worked yesterday |  |
-| `dfd776c3e9` | j'ai acheté un cadeau | zhay ash-TAY uhn ka-DOH | I bought a present |  |
-| `62470cd643` | j'ai bien dormi | zhay byan dor-MEE | I slept well |  |
-| `26f9df40de` | qu'est-ce que tu as fait? | kes kuh tew a feh? | what did you do? |  |
-| `4d3baa82a4` | je n'ai pas compris | zhuh neh pa kohn-PREE | I didn't understand |  |
-| `8cc9402a40` | j'ai vu un film | zhay vew uhn feelm | I saw a film |  |
-| `5914330374` | on a parlé | oh na par-LAY | we talked |  |
-| `e31495a287` | ça t'a plu? | sa ta plew? | did you like it? |  |
-| `fade78121e` | qu'est-ce que tu as fait ce week-end? | kes kuh tew a feh suh wee-KEND? | conversation: What did you do this weekend? |  |
-| `fa0c4c1722` | samedi, j'ai travaillé. dimanche, j'ai vu un film. | sam-DEE, zhay tra-va-YAY. dee-MAHNSH, zhay vew uhn feelm. | conversation: Saturday I worked. Sunday I saw a film. |  |
-| `844c08f31b` | oui, mais je n'ai pas tout compris. | wee, meh zhuh neh pa too kohn-PREE. | conversation: Yes, but I didn't understand everything. |  |
-| `1544c9d266` | c'était en français? | say-TEH ahn frahn-SEH? | conversation: Was it in French? |  |
-| `0f968db9aa` | oui! et après, on a parlé au café. | wee! ay a-PREH, oh na par-LAY oh ka-FAY. | conversation: Yes! And afterwards, we talked at the café. |  |
+| `b75024f50f` | ariko | a-ree-ko | but |  |
+| `8894c3e5b1` | kuko | koo-ko | because |  |
+| `33f9aeab7b` | kandi | kan-dee | and, also |  |
+| `4e3e512247` | canke | chan-keh | or |  |
+| `bcc4d4f038` | maze | ma-zeh | then, after that |  |
+| `75b164ab71` | hamwe | ha-mweh | together |  |
+| `cb5b2e90ec` | ndashaka kuza, ariko ndarushe | nda-sha-ka koo-za, a-ree-ko nda-roo-sheh | I want to come, but I am tired |  |
+| `a28e81d3ad` | sinzoza, kuko ndarwaye | seen-zo-za, koo-ko nda-rwa-yeh | I'm not coming, because I'm sick |  |
+| `3c5aca19ab` | icayi canke ikawa? | ee-cha-yee chan-keh ee-ka-wa? | tea or coffee? |  |
+| `a4e047a3e6` | nanje | nan-jeh | me too |  |
+| `f78c7b2254` | ngwino, tugende! | ngwee-no, too-ghen-deh! | conversation: Come on, let's go! |  |
+| `d8b41c46d0` | ndashaka kuza, ariko ndarushe. | nda-sha-ka koo-za, a-ree-ko nda-roo-sheh. | conversation: I want to come, but I am tired. |  |
+| `66f1f7b8cd` | kuko nakoze cane. | koo-ko na-ko-zeh cha-neh. | conversation: Because I worked a lot. |  |
+| `cdb0fd8f30` | ntaco. icayi canke ikawa? | nta-cho. ee-cha-yee chan-keh ee-ka-wa? | conversation: No problem. Tea or coffee? |  |
+| `1db02811c4` | icayi, ndakwinginze. | ee-cha-yee, nda-kween-gheen-zeh. | conversation: Tea, please. |  |
+| `9ec49b139f` | nanje! | nan-jeh! | conversation: Me too! |  |
 
-## Unit 30 · Where did you go?
+## Unit 30 · Telling a story
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `736931af11` | je suis allée à Paris | zhuh swee za-LAY a pa-REE | I went to Paris |  |
-| `bfb685ec31` | tu es allé à la mer? | tew eh za-LAY a la mehr? | did you go to the seaside? (to a man) |  |
-| `461fbfe121` | tu es allée à la mer? | tew eh za-LAY a la mehr? | did you go to the seaside? (to a woman) |  |
-| `e077a54ccb` | je suis arrivée hier | zhuh swee za-ree-VAY yehr | I arrived yesterday |  |
-| `923f45a2cd` | je suis restée à la maison | zhuh swee res-TAY a la meh-ZOHN | I stayed home |  |
-| `9591c14855` | je suis rentrée tard | zhuh swee rahn-TRAY tar | I came home late |  |
-| `912e7b2807` | je suis sortie avec des amis | zhuh swee sor-TEE a-VEK day za-MEE | I went out with friends |  |
-| `a694d3b403` | c'était super | say-TEH sew-PEHR | it was great |  |
-| `8a793e14f2` | je suis née en Amérique | zhuh swee nay ahn na-may-REEK | I was born in America |  |
-| `3008925ddb` | le train est parti | luh tran eh par-TEE | the train has left |  |
-| `12f3d92210` | tu es allé où en vacances? | tew eh za-LAY oo ahn va-KAHNS? | conversation: Where did you go on vacation? |  |
-| `8517e35ea8` | je suis allée à Nice. | zhuh swee za-LAY a nees. | conversation: I went to Nice. |  |
-| `b63606cd5f` | oui, tous les jours. c'était super! | wee, too lay zhoor. say-TEH sew-PEHR! | conversation: Yes, every day. It was great! |  |
-| `c17b836f74` | tu es rentré quand? | tew eh rahn-TRAY kahn? | conversation: When did you get back? |  |
-| `a0ab2800fe` | je suis arrivée hier soir. | zhuh swee za-ree-VAY yehr swar. | conversation: I arrived last night. |  |
-
-## Unit 31 · Plans
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `7bf6d8d506` | demain, je vais à Lyon | duh-MAN, zhuh veh a lyohn | tomorrow I'm going to Lyon |  |
-| `b145a50605` | je vais sortir ce soir | zhuh veh sor-TEER suh swar | I'm going out tonight |  |
-| `b5028b7acb` | qu'est-ce que tu fais demain? | kes kuh tew feh duh-MAN? | what are you doing tomorrow? |  |
-| `eb67bbb1a0` | la semaine prochaine | la suh-MEN pro-SHEN | next week |  |
-| `baee8baf71` | l'année prochaine | la-NAY pro-SHEN | next year |  |
-| `a643d90eed` | cet été, je vais en Provence | seh tay-TAY, zhuh veh ahn pro-VAHNS | this summer I'm going to Provence |  |
-| `d917f95602` | je vais t'appeler plus tard | zhuh veh ta-PLAY plew tar | I'm going to call you later |  |
-| `bbb3e41bf7` | on part à neuf heures | ohn par a nuh VUHR | we're leaving at nine |  |
-| `b552b4aea4` | je reviens tout de suite | zhuh ruh-VYAN too duh sweet | I'll be right back |  |
-| `a4c4f64ac3` | demain, je vais à Lyon. | duh-MAN, zhuh veh a lyohn. | conversation: Tomorrow I'm going to Lyon. |  |
-| `003ab7fc52` | tu pars à quelle heure? | tew par a ke LUHR? | conversation: What time are you leaving? |  |
-| `0d83da37f6` | on part à neuf heures. | ohn par a nuh VUHR. | conversation: We're leaving at nine. |  |
-| `a836c24b23` | et cet été? | ay seh tay-TAY? | conversation: And this summer? |  |
-| `27eb7f6295` | cet été, je vais en Provence. et toi? | seh tay-TAY, zhuh veh ahn pro-VAHNS. ay twa? | conversation: This summer I'm going to Provence. And you? |  |
-| `783b578d7b` | moi, je reste ici. je vais travailler! | mwa, zhuh rest ee-SEE. zhuh veh tra-va-YAY! | conversation: Me, I'm staying here. I'm going to work! |  |
-
-## Unit 32 · What will happen
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `eae863c04f` | il pleuvra demain | eel pluh-VRA duh-MAN | it will rain tomorrow |  |
-| `4e3d5a2d73` | ce sera super | suh suh-RA sew-PEHR | it will be great |  |
-| `2e845649df` | je te téléphonerai | zhuh tuh tay-lay-fon-RAY | I will phone you |  |
-| `dde0c1d070` | je viendrai aussi | zhuh vyan-DRAY oh-SEE | I'll come too |  |
-| `03d024b973` | qu'est-ce que tu feras? | kes kuh tew fuh-RA? | what will you do? |  |
-| `22d80c5f11` | un jour, j'irai en France | uhn zhoor, zhee-RAY ahn frahns | one day I'll go to France |  |
-| `5541d58c59` | on se verra bientôt | ohn suh veh-RA byan-TOH | we'll see each other soon |  |
-| `3ffcab60c8` | je ne sais pas encore | zhuh nuh seh pa zahn-KOR | I don't know yet |  |
-| `1495cc898c` | peut-être | puh-TETR | maybe |  |
-| `bd6c7e983b` | j'espère | zhes-PEHR | I hope so |  |
-| `a209aec4c9` | qu'est-ce que tu feras l'année prochaine? | kes kuh tew fuh-RA la-NAY pro-SHEN? | conversation: What will you do next year? |  |
-| `50e42c2b18` | je ne sais pas encore. peut-être Paris. | zhuh nuh seh pa zahn-KOR. puh-TETR pa-REE. | conversation: I don't know yet. Maybe Paris. |  |
-| `ad994a90f9` | si tu vas à Paris, je viendrai aussi! | see tew va za pa-REE, zhuh vyan-DRAY oh-SEE! | conversation: If you go to Paris, I'll come too! |  |
-| `d9d0dc77ac` | super! ce sera génial. | sew-PEHR! suh suh-RA zhay-NYAL. | conversation: Great! It will be fantastic. |  |
-| `598dbd0042` | je te téléphonerai. | zhuh tuh tay-lay-fon-RAY. | conversation: I will phone you. |  |
-| `7741c3691b` | j'espère! on se verra bientôt. | zhes-PEHR! ohn suh veh-RA byan-TOH. | conversation: I hope so! We'll see each other soon. |  |
-
-## Unit 33 · Want to, have to, can
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `c93745ef09` | je veux apprendre le français | zhuh vuh za-PRAHNDR luh frahn-SEH | I want to learn French |  |
-| `bb10feec0d` | je dois y aller | zhuh dwa zee a-LAY | I have to go |  |
-| `0ceb3380e9` | je dois travailler | zhuh dwa tra-va-YAY | I have to work |  |
-| `3c80dc2a9c` | je peux vous aider? | zhuh puh voo zeh-DAY? | can I help you? (polite) |  |
-| `ae6685ec50` | tu veux venir? | tew vuh vuh-NEER? | do you want to come? |  |
-| `8666cbb8af` | je ne peux pas venir | zhuh nuh puh pa vuh-NEER | I can't come |  |
-| `e71049bacd` | je dois partir demain | zhuh dwa par-TEER duh-MAN | I have to leave tomorrow |  |
-| `fc0e9eda39` | je voudrais visiter Paris | zhuh voo-DREH vee-zee-TAY pa-REE | I'd like to visit Paris |  |
-| `6cae2a1579` | j'aime voyager | zhem vwa-ya-ZHAY | I like traveling |  |
-| `804d52fabd` | c'est difficile | say dee-fee-SEEL | it's difficult |  |
-| `a0e1b8dd48` | il faut réserver | eel foh ray-zehr-VAY | you need to book |  |
-| `60fcca93eb` | tu veux venir au restaurant ce soir? | tew vuh vuh-NEER oh res-to-RAHN suh swar? | conversation: Do you want to come to the restaurant tonight? |  |
-| `f9ad402aee` | je voudrais, mais je ne peux pas venir. | zhuh voo-DREH, meh zhuh nuh puh pa vuh-NEER. | conversation: I'd like to, but I can't come. |  |
-| `57536f17bf` | je dois travailler, et je dois partir demain. | zhuh dwa tra-va-YAY, ay zhuh dwa par-TEER duh-MAN. | conversation: I have to work, and I have to leave tomorrow. |  |
-| `f88deec33c` | dommage! alors, la semaine prochaine? | do-MAZH! a-LOR, la suh-MEN pro-SHEN? | conversation: Too bad! Next week, then? |  |
-| `1cb2a4938f` | oui, avec plaisir. bon, je dois y aller! | wee, a-VEK pleh-ZEER. bohn, zhuh dwa zee a-LAY! | conversation: Yes, gladly. Well, I have to go! |  |
-
-## Unit 34 · A day
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `7be6f58fdf` | je me réveille à sept heures | zhuh muh ray-VEY a seh TUHR | I wake up at seven |  |
-| `7493449422` | à sept heures | a seh TUHR | part of: I wake up at seven |  |
-| `dc8f28778b` | je me lève tôt | zhuh muh lev toh | I get up early |  |
-| `0a9d6646d6` | je prends le petit-déjeuner | zhuh prahn luh puh-tee-day-zhuh-NAY | I have breakfast |  |
-| `fccf3580c2` | je vais au travail | zhuh veh oh tra-VIE | I go to work |  |
-| `a6108eb1db` | je déjeune à midi | zhuh day-ZHUHN a mee-DEE | I have lunch at noon |  |
-| `341cc2a9f5` | je rentre à la maison | zhuh rahntr a la meh-ZOHN | I go back home |  |
-| `e8e9f6508c` | je dîne à huit heures | zhuh deen a wee TUHR | I have dinner at eight |  |
-| `e95f989dd8` | je me couche tard | zhuh muh koosh tar | I go to bed late |  |
-| `3a62256afe` | tu te lèves à quelle heure? | tew tuh lev a ke LUHR? | what time do you get up? |  |
-| `f5a56056db` | d'habitude | da-bee-TEWD | usually |  |
-| `edb702dbb1` | je me lève tôt, à sept heures. | zhuh muh lev toh, a seh TUHR. | conversation: I get up early, at seven o'clock. |  |
-| `a90a39b05e` | et après? | ay a-PREH? | conversation: And then? |  |
-| `17160951d8` | je prends le petit-déjeuner, et je vais au travail. | zhuh prahn luh puh-tee-day-zhuh-NAY, ay zhuh veh oh tra-VIE. | conversation: I have breakfast, and I go to work. |  |
-| `81d29a4825` | tu rentres à quelle heure? | tew rahntr a ke LUHR? | conversation: What time do you get home? |  |
-| `267b4dd5a1` | d'habitude, à six heures. et je me couche tard! | da-bee-TEWD, a see ZUHR. ay zhuh muh koosh tar! | conversation: Usually at six o'clock. And I go to bed late! |  |
-
-## Unit 35 · Verb patterns
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `07b377ae95` | je parle français | zhuh parl frahn-SEH | I speak French |  |
-| `6dbcb1dd62` | tu parles français? | tew parl frahn-SEH? | do you speak French? |  |
-| `eebbb0fc5f` | elle parle anglais | el parl ahn-GLEH | she speaks English |  |
-| `5abdb1833f` | on parle un peu | ohn parl uhn puh | we speak a little |  |
-| `c1bfed76a8` | ils parlent anglais | eel parl tahn-GLEH | they speak English |  |
-| `698a884aa1` | je prends un café | zhuh prahn zuhn ka-FAY | I'll have a coffee |  |
-| `9a48c32262` | tu prends quelque chose? | tew prahn kel-kuh shohz? | will you have something? |  |
-| `c635b33a1d` | nous allons au cinéma | noo za-LOHN oh see-nay-MA | we're going to the movies |  |
-| `36884defc2` | je dors peu | zhuh dor puh | I don't sleep much |  |
-| `18524a49a1` | je comprends | zhuh kohn-PRAHN | I understand |  |
-| `e4d45a775d` | tu comprends? | tew kohn-PRAHN? | do you understand? |  |
-| `25d2e08d27` | je parle un peu. et toi, tu parles anglais? | zhuh parl uhn puh. ay twa, tew parl ahn-GLEH? | conversation: I speak a little. And you, do you speak English? |  |
-| `83139fa816` | oui, et mes amis parlent anglais aussi. | wee, ay may za-MEE parl tahn-GLEH oh-SEE. | conversation: Yes, and my friends speak English too. |  |
-| `26b73db597` | super! tu prends quelque chose? | sew-PEHR! tew prahn kel-kuh shohz? | conversation: Great! Will you have something? |  |
-| `c428dfc1dc` | je prends un café. tu comprends tout? | zhuh prahn zuhn ka-FAY. tew kohn-PRAHN too? | conversation: I'll have a coffee. Do you understand everything? |  |
-| `5024c334a0` | non, mais je comprends un peu! | nohn, meh zhuh kohn-PRAHN uhn puh! | conversation: No, but I understand a little! |  |
-
-## Unit 36 · But, because, if
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `0375f4ce79` | j'aime ça, mais c'est cher | zhem sa, meh say shehr | I like it, but it's expensive |  |
-| `943c54bf47` | je reste à la maison parce que je suis fatiguée | zhuh rest a la meh-ZOHN pars kuh zhuh swee fa-tee-GAY | I'm staying home because I'm tired |  |
-| `45f04fb571` | parce que je suis fatiguée | pars kuh zhuh swee fa-tee-GAY | part of: I'm staying home because I'm tired |  |
-| `0b860b1e3e` | s'il pleut, je reste à la maison | seel pluh, zhuh rest a la meh-ZOHN | if it rains, I'll stay home |  |
-| `5cfb7afe17` | je reste à la maison | zhuh rest a la meh-ZOHN | part of: if it rains, I'll stay home |  |
-| `ec19ec8e9d` | donc | dohnk | so, therefore |  |
-| `0abd21b7d3` | moi aussi | mwa oh-SEE | me too |  |
-| `2fa4868a86` | moi non plus | mwa nohn plew | me neither |  |
-| `1f2c39cae2` | ou bien | oo byan | or else |  |
-| `551e1c2328` | pourtant | poor-TAHN | yet, however |  |
-| `f1ec924003` | plutôt | plew-TOH | rather, instead |  |
-| `781ccdd2e1` | alors | a-LOR | so, well then |  |
-| `25b104d760` | on va se promener? | ohn va suh prom-NAY? | conversation: Shall we go for a walk? |  |
-| `43b8bf1fe1` | il pleut, et je suis fatiguée. je reste à la maison. | eel pluh, ay zhuh swee fa-tee-GAY. zhuh rest a la meh-ZOHN. | conversation: It's raining, and I'm tired. I'm staying home. |  |
-| `972c0f1c67` | moi aussi, je suis fatiguée. mais on va au café? | mwa oh-SEE, zhuh swee fa-tee-GAY. meh ohn va oh ka-FAY? | conversation: I'm tired too. But shall we go to the café? |  |
-| `c3d5201336` | s'il pleut, je ne sors pas. donc, non! | seel pluh, zhuh nuh sor pa. dohnk, nohn! | conversation: If it rains, I don't go out. So, no! |  |
-| `7961e333ca` | bon, alors je viens chez toi! | bohn, a-LOR zhuh vyan sheh twa! | conversation: Well then, I'm coming to your place! |  |
-
-## Unit 37 · Already, never
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `1543ec5636` | j'ai déjà mangé | zhay day-ZHA mahn-ZHAY | I've already eaten |  |
-| `e6c53cab4a` | pas encore | pa zahn-KOR | not yet |  |
-| `a29bac0901` | je ne suis jamais allée à Marseille | zhuh nuh swee zha-MEH za-LAY a mar-SEY | I've never been to Marseille |  |
-| `4a29ad7288` | tu es déjà allé en France? | tew eh day-ZHA a-LAY ahn frahns? | have you ever been to France? (to a man) |  |
-| `655e78d872` | tu es déjà allée en France? | tew eh day-ZHA a-LAY ahn frahns? | have you ever been to France? (to a woman) |  |
-| `a249f75b66` | toujours | too-ZHOOR | always |  |
-| `35c5558dc1` | tu es encore là? | tew eh zahn-KOR la? | are you still here? |  |
-| `5d25aae7d3` | tu l'as déjà vu? | tew la day-ZHA vew? | have you already seen it? |  |
-| `b8edd07464` | je ne l'ai jamais vu | zhuh nuh lay zha-MEH vew | I've never seen it |  |
-| `cb55ba2b05` | je viens de manger | zhuh vyan duh mahn-ZHAY | I've just eaten |  |
-| `cb11db5607` | parfois | par-FWA | sometimes |  |
-| `68d1e8bb4f` | tu es déjà allé à Marseille? | tew eh day-ZHA a-LAY a mar-SEY? | conversation: Have you ever been to Marseille? |  |
-| `5f2c8e8d73` | non, je ne suis jamais allée à Marseille. | nohn, zhuh nuh swee zha-MEH za-LAY a mar-SEY. | conversation: No, I've never been to Marseille. |  |
-| `65f20baa00` | c'est magnifique! et tu as déjà mangé la bouillabaisse? | say ma-nyee-FEEK! ay tew a day-ZHA mahn-ZHAY la boo-ya-BES? | conversation: It is magnificent! And have you ever eaten bouillabaisse? |  |
-| `d988cd9251` | pas encore. qu'est-ce que c'est? | pa zahn-KOR. kes kuh say? | conversation: Not yet. What is it? |  |
-| `68491854c8` | une soupe de poisson. c'est délicieux! | ewn soop duh pwa-SOHN. say day-lee-SYUH! | conversation: A fish soup. It's delicious! |  |
-| `009e3c3dbe` | alors un jour, j'irai à Marseille! | a-LOR uhn zhoor, zhee-RAY a mar-SEY! | conversation: Then one day I'll go to Marseille! |  |
-
-## Unit 38 · Telling a story
-
-| File name | French | Pronunciation | Meaning | Recorded |
-|---|---|---|---|---|
-| `fb7e75456a` | d'abord | da-BOR | first |  |
-| `af29526fba` | ensuite | ahn-SWEET | then, next |  |
-| `0ff920955f` | tout à coup | too ta koo | suddenly |  |
-| `ca37bc0b2c` | finalement | fee-nal-MAHN | in the end, finally |  |
-| `ae1c0c04ed` | j'ai croisé un ami | zhay krwa-ZAY uh na-MEE | I ran into a friend |  |
-| `2b2d9e4a73` | on s'est assis dans un café | ohn seh ta-SEE dahn zuhn ka-FAY | we sat down in a café |  |
-| `5dd6e7dbd9` | il a commencé à pleuvoir | ee la ko-mahn-SAY a pluh-VWAR | it started to rain |  |
-| `f2266e61de` | j'ai raté le bus | zhay ra-TAY luh bews | I missed the bus |  |
-| `354240731e` | alors j'ai pris un taxi | a-LOR zhay pree zuhn tak-SEE | so I took a taxi |  |
-| `5f25f1ce56` | et après, qu'est-ce qui s'est passé? | ay a-PREH, kes kee seh pa-SAY? | and then what happened? |  |
-| `81249ffe52` | hier, j'ai raté le bus. | yehr, zhay ra-TAY luh bews. | conversation: Yesterday I missed the bus. |  |
-| `59bd887faa` | oh non! et après? | oh nohn! ay a-PREH? | conversation: Oh no! And then? |  |
-| `6c8c97bcb6` | d'abord, j'ai croisé un ami. on s'est assis dans un café. | da-BOR, zhay krwa-ZAY uh na-MEE. ohn seh ta-SEE dahn zuhn ka-FAY. | conversation: First I ran into a friend. We sat down in a café. |  |
-| `b9fc8529b5` | et ensuite? | ay ahn-SWEET? | conversation: And next? |  |
-| `da1c8ef0ba` | tout à coup, il a commencé à pleuvoir. | too ta koo, ee la ko-mahn-SAY a pluh-VWAR. | conversation: Suddenly it started to rain. |  |
-| `6d8db42dcd` | alors j'ai pris un taxi, et finalement je suis arrivée en retard! | a-LOR zhay pree zuhn tak-SEE, ay fee-nal-MAHN zhuh swee za-ree-VAY ahn ruh-TAR! | conversation: So I took a taxi, and in the end I arrived late! |  |
+| `37dd4e89cf` | ejo nagiye ku isoko | eh-jo na-ghee-yeh koo ee-so-ko | yesterday I went to the market |  |
+| `b02f6ad8b8` | naguze ibitoke n'inyama | na-goo-zeh ee-bee-to-keh nee-nya-ma | I bought bananas and meat |  |
+| `700a804a9e` | maze nabonye umugenzi wanje | ma-zeh na-bo-nyeh oo-moo-ghen-zee wan-jeh | then I saw my friend |  |
+| `413379535d` | twanyoye icayi hamwe | twa-nyo-yeh ee-cha-yee ha-mweh | we drank tea together |  |
+| `67297b4e77` | maze imvura iraza | ma-zeh eem-voo-ra ee-ra-za | then the rain came |  |
+| `721ed3903f` | twagiye i muhira | twa-ghee-yeh ee moo-hee-ra | we went home |  |
+| `b634c49c5b` | wari umusi mwiza | wa-ree oo-moo-see mwee-za | it was a good day |  |
+| `52a977e2aa` | vyagenze gute? | vya-ghen-zeh goo-teh? | what happened? |  |
+| `2d993f0c0d` | mbwira | mbwee-ra | tell me |  |
+| `ea87e94ece` | kera | keh-ra | long ago |  |
+| `d02d4aef86` | vyagenze gute ejo? | vya-ghen-zeh goo-teh eh-jo? | conversation: How did it go yesterday? |  |
+| `7063abf9e4` | ejo nagiye ku isoko. | eh-jo na-ghee-yeh koo ee-so-ko. | conversation: Yesterday I went to the market. |  |
+| `9797712f7f` | waguze iki? | wa-goo-zeh ee-kee? | conversation: What did you buy? |  |
+| `d3230cbf37` | naguze ibitoke n'inyama. | na-goo-zeh ee-bee-to-keh nee-nya-ma. | conversation: I bought bananas and meat. |  |
+| `d698249736` | maze? | ma-zeh? | conversation: And then? |  |
+| `58a7343519` | maze nabonye umugenzi wanje. | ma-zeh na-bo-nyeh oo-moo-ghen-zee wan-jeh. | conversation: Then I saw my friend. |  |
+| `1585549502` | twanyoye icayi hamwe. | twa-nyo-yeh ee-cha-yee ha-mweh. | conversation: We drank tea together. |  |
+| `fd29397ffd` | ni vyiza! mbwira kandi. | nee vyee-za! mbwee-ra kan-dee. | conversation: Nice! Tell me more. |  |
+| `b4ce503b7e` | maze imvura iraza, twagiye i muhira. | ma-zeh eem-voo-ra ee-ra-za, twa-ghee-yeh ee moo-hee-ra. | conversation: Then the rain came, and we went home. |  |
+| `18eef29e22` | wari umusi mwiza! | wa-ree oo-moo-see mwee-za! | conversation: It was a good day! |  |
 
 ## The alphabet
 
-| File name | French | Pronunciation | Meaning | Recorded |
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `7ecde348ff` | chat | sha | name of a (vowel) |  |
-| `519902d4d8` | ami | a-MEE | example for a: friend |  |
-| `593b743b20` | le | luh | name of e (vowel) |  |
-| `0f6878f15a` | petit | puh-TEE | example for e: small |  |
-| `f424452a96` | café | ka-FAY | name of é (vowel) |  |
-| `64d0cbc5f0` | été | ay-TAY | example for é: summer |  |
-| `eba4737806` | mère | mehr | name of è (vowel) |  |
-| `48697b1ebf` | très | treh | example for è: very |  |
-| `8a25185f3c` | midi | mee-DEE | name of i (vowel) |  |
-| `f12ecf748a` | lit | lee | example for i: bed |  |
-| `60d6c4b5bc` | vélo | vay-LOH | name of o (vowel) |  |
-| `984ac749fe` | mot | moh | example for o: word |  |
-| `a3da4c6307` | tu | tew | name of u (vowel) |  |
-| `5207bccad2` | rue | rew | example for u: street |  |
-| `e136abe34d` | vous | voo | name of ou (letter) |  |
-| `d1695e2cec` | rouge | roozh | example for ou: red |  |
-| `55cbe7fd00` | moi | mwa | name of oi (letter) |  |
-| `87538fd454` | beaucoup | boh-KOO | name of au (letter) |  |
-| `849ddd456f` | eau | oh | example for au: water |  |
-| `5f49e229d8` | sœur | suhr | example for eu: sister |  |
-| `906e82256a` | lait | leh | name of ai (letter) |  |
-| `4f728e8f7e` | mais | meh | example for ai: but |  |
-| `e3772ac4b4` | France | frahns | name of an (letter) |  |
-| `ae31f93bc1` | enfant | ahn-FAHN | example for an: child |  |
-| `bda1f7ce00` | vin | van | name of in (letter) |  |
-| `4582cd02ee` | pain | pan | example for in: bread |  |
-| `2750061861` | chaud | shoh | example for ch: hot |  |
-| `49b916e84a` | montagne | mohn-TANY | name of gn (letter) |  |
-| `2e48c96274` | champagne | shahn-PANY | example for gn: champagne |  |
-| `61f611a4fd` | qui | kee | example for qu: who |  |
-| `24125d7a2c` | ça | sa | name of ç (letter) |  |
-| `22390ad11c` | Paris | pa-REE | example for r: Paris |  |
-| `cb00b3bdc9` | hôtel | oh-TEL | name of h (letter) |  |
-| `b714ebb17d` | fille | feey | name of ill (letter) |  |
-| `8c577c0b70` | travail | tra-VIE | example for ill: work |  |
-| `996c8da3ca` | maison | meh-ZOHN | name of s (letter) |  |
-| `7b7074fca3` | rose | rohz | example for s: rose; pink |  |
+| `c63c60d252` | abana | a-ba-na | example for a: children |  |
+| `0b9673695d` | neza | neh-za | example for e: well, nicely |  |
+| `19a8b6aebf` | ijoro | ee-jo-ro | example for o: night |  |
+| `e63e9192ca` | ndashaka | nda-sha-ka | example for sh: I want |  |
+| `1074a1f9b2` | ijambo | ee-jam-bo | example for j: word |  |
+| `937237b8c2` | igitoke | ee-ghee-to-keh | name of g (letter) |  |
+| `345a8ac6dc` | kugenda | koo-ghen-da | example for g: to go |  |
+| `71d65d55de` | imbwa | eem-bwa | name of bw (letter) |  |
+| `781eea4e66` | umukobwa | oo-moo-ko-bwa | example for bw: girl, daughter |  |
+| `8511897b5f` | urwara | oo-rwa-ra | name of rw (letter) |  |
+| `ced4006514` | icatsi | ee-cha-tsee | name of ts (letter) |  |
+| `b9cd93dd18` | umwotsi | oo-mwo-tsee | example for ts: smoke |  |
+| `472e29bcca` | ivyiza | ee-vyee-za | name of vy (letter) |  |
+| `ea0483c8bf` | abavyeyi | a-ba-vyeh-yee | example for vy: parents |  |
+| `70f4e5fb1a` | ngiye | nghee-yeh | example for ng: I'm going |  |
+| `c8999f284e` | inkoko | een-ko-ko | example for nk: chicken |  |
+| `e1313f0a1b` | impene | eem-peh-neh | name of mp (letter) |  |
