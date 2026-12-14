@@ -1,7 +1,7 @@
-Learn Portuguese by Ear
+Learn Kirundi by Ear
 Built from Learn Thai by Ear, Copyright (c) 2026 NewhopeLaw (https://github.com/newhopelaw/learn-thai),
-by way of Learn Hebrew by Ear.
-Portuguese course content and changes Copyright (c) 2026 the Learn Portuguese by Ear contributors.
+by way of Learn Hebrew by Ear and Learn Portuguese by Ear.
+Kirundi course content and changes Copyright (c) 2026 the Learn Kirundi by Ear contributors.
 
 The lesson content in this repository is licensed under the
 Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).
@@ -11,3 +11,9 @@ as long as you give appropriate credit and distribute your contributions under
 the same license.
 
 Full license text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Exception: the computer voice recordings in audio/male and audio/female are made with Meta's
+MMS text-to-speech model for Kirundi (https://huggingface.co/facebook/mms-tts-run), which is
+licensed under CC BY-NC 4.0. Those recordings share that license: free to use and share with
+credit, but not for commercial use. https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Native speakers' recordings (in native/) are under CC BY-SA 4.0 like the rest of the course.
