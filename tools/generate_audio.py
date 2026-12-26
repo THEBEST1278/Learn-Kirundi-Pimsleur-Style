@@ -27,10 +27,15 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MODEL = os.environ.get('MMS_MODEL', 'facebook/mms-tts-run')
+NOISE = (0.2, 0.2)  # less random variation than the model's own: clearer speech, nearly always
+LIVELY = (0.667, 0.8)  # the model's own, for takes numbered over 100: now and then it gets a word the calm one can't
 RATE = 0.85  # slower than normal; the app compensates with playbackRate, see THAI_BASE_RATE in app.js
 FOLDERS = ('male', 'female')
 LETTERS = r"A-Za-z'’"  # app/lang.js: notLetters
 PAUSE = {',': 0.22, ';': 0.3, ':': 0.3, '.': 0.42, '!': 0.42, '?': 0.42, '…': 0.45, '—': 0.3}
+# Every take is a little different (the seed). The clearest take of each phrase, chosen by tools/pick_takes.py:
+# text id -> seed. A phrase that is not in the file uses seed 1.
+SEEDS_FILE = ROOT / 'tools' / 'voice-takes.json'
 TIMING_FILE = ROOT / 'app' / 'audio-timing.js'
 
 
@@ -50,6 +55,7 @@ def init_worker():
     W['tok'] = AutoTokenizer.from_pretrained(MODEL)
     W['model'] = VitsModel.from_pretrained(MODEL).eval()
     W['model'].speaking_rate = RATE
+    W['seeds'] = json.loads(SEEDS_FILE.read_text(encoding='utf-8')) if SEEDS_FILE.exists() else {}
     W['vocab'] = W['tok'].get_vocab()
     # Catch the predicted length of every input symbol, to know when each word is said.
     W['dur'] = []
@@ -71,6 +77,7 @@ def speak(text, seed):
     """16 kHz float audio and, per word, [start s, end s, end index in text]."""
     import numpy as np
     torch, tok, model, vocab = W['torch'], W['tok'], W['model'], W['vocab']
+    model.noise_scale, model.noise_scale_duration = LIVELY if seed > 100 else NOISE
     sr, hop = model.config.sampling_rate, int(np.prod(model.config.upsample_rates))  # audio samples per frame
     audio, words, t = [], [], 0.0
     for at, piece, pause in segments(text):
@@ -156,8 +163,7 @@ def to_mp3(w, sr, out):
 def job(text):
     """Make both voices for one text. Returns (text, timing ms list or None, error)."""
     try:
-        seed = int(key(text), 16) % (2 ** 31)
-        w, words, sr = speak(text, seed)
+        w, words, sr = speak(text, W['seeds'].get(key(text), 1))
         flat = []
         for a, b, end in words:
             flat += [round(a * 1000), round(b * 1000), end, 1]

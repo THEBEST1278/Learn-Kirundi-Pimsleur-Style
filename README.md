@@ -60,8 +60,10 @@ switched off. You pick whose voice gives your answers: Eric's or Aline's.
 There is no Kirundi voice from Microsoft, Google or Apple. The computer voice is Meta's open MMS
 text-to-speech model for Kirundi, [facebook/mms-tts-run](https://huggingface.co/facebook/mms-tts-run)
 (licence CC BY-NC 4.0). Eric is that voice; Aline is the same voice raised in pitch with
-[WORLD](https://github.com/mmorise/World) (`tools/generate_audio.py`). It is clear, but it has no
-question intonation (a question sounds like a statement) and its tones are only partly right.
+[WORLD](https://github.com/mmorise/World) (`tools/generate_audio.py`). Every take comes out a little
+different, so `tools/pick_takes.py` makes several takes of each phrase, lets Meta's speech recognizer write
+down what it hears, and keeps the clearest. It is still a computer: it has no question intonation (a question
+sounds like a statement), its tones are only partly right, and it may blur a very short word.
 Recordings by native speakers are the real fix, and the app is built for them: see below.
 
 ### Native speaker audio
@@ -121,6 +123,7 @@ The pronunciation guide (`rom`) is made from the spelling when it is left out. T
 ```sh
 pip install torch transformers scipy pyworld "setuptools<81"
 node tools/check_course.js          # catch mistakes: missing meanings, duplicates
+python tools/pick_takes.py          # choose the clearest take of each new phrase (slow, optional)
 python tools/generate_audio.py      # computer voices for every new phrase (downloads the MMS model)
 node tools/recording_list.js        # update the recording lists
 sh tools/bump.sh                    # new version, so installed apps update themselves
