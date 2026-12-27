@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 582 recorded so far.
+For a man: these are the forms a man says. 0 of 598 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -742,3 +742,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `70f4e5fb1a` | ngiye | nghee-yeh | example for ng: I'm going |  |
 | `c8999f284e` | inkoko | een-ko-ko | example for nk: chicken |  |
 | `e1313f0a1b` | impene | eem-peh-neh | name of mp (letter) |  |
+
+## Short texts
+
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d8e6836dee` | harugurutse | ha-roo-goo-roo-tseh | Signs in town: Open |  |
+| `5cda48b3d3` | harugaye uyu musi | ha-roo-ga-yeh oo-yoo moo-see | Signs in town: Closed today |  |
+| `cdb62981cd` | aho gusohokera | a-ho goo-so-ho-keh-ra | Signs in town: Exit |  |
+| `2645fbc33c` | akazu ka surwumwe | a-ka-zoo ka soo-rwoo-mweh | Signs in town: Toilet |  |
+| `1865befc54` | iduka ry'imiti | ee-doo-ka ryee-mee-tee | Signs in town: Pharmacy |  |
+| `35ac5e5a5c` | amahoro! mbabarira, natevye. | a-ma-ho-ro! mba-ba-ree-ra, na-teh-vyeh. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `db44be1af6` | imvura iraguye cane. | eem-voo-ra ee-ra-goo-yeh cha-neh. | A friend who's late: It's raining a lot. |  |
+| `947569a53c` | ndi mu bisi. | ndee moo bee-see. | A friend who's late: I'm on the bus. |  |
+| `5e7d589c46` | nzoshika muri kafe mu minota icumi. | nzo-shee-ka moo-ree ka-feh moo mee-no-ta ee-choo-mee. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `30a2a89ad3` | ndashonje cane! turabonana! | nda-shon-jeh cha-neh! too-ra-bo-na-na! | A friend who's late: I'm very hungry! See you soon! |  |
+| `f958d3a04a` | umusi umwe, Keza yagiye ku isoko. | oo-moo-see oo-mweh, keh-za ya-ghee-yeh koo ee-so-ko. | The lost wallet: One day Keza went to the market. |  |
+| `e9dd889566` | bukwi na bukwi yavuze ati: "agasakoshi kanje kari he?" | boo-kwee na boo-kwee ya-voo-zeh a-tee: "a-ga-sa-ko-shee kan-jeh ka-ree heh?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `14e60084e2` | yari afise ubwoba bwinshi. | ya-ree a-fee-seh oo-bwo-ba bween-shee. | The lost wallet: She was very worried. |  |
+| `747490ed52` | umugabo yavuze ati: "aka ni agasakoshi kawe?" | oo-moo-ga-bo ya-voo-zeh a-tee: "a-ka nee a-ga-sa-ko-shee ka-weh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ba23feebb2` | "ego! urakoze!" Keza yavuze. | "eh-go! oo-ra-ko-zeh!" keh-za ya-voo-zeh. | The lost wallet: “Yes! Thank you!” said Keza. |  |
+| `08e6f00234` | mu nyuma yari anezerewe. "Imana ishimwe!" | moo nyoo-ma ya-ree a-neh-zeh-reh-weh. "ee-ma-na ee-shee-mweh!" | The lost wallet: In the end she was happy. “Thank God!” |  |

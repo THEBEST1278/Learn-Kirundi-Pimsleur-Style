@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 582 recorded so far.
+For a woman: these are the forms a woman says. 0 of 615 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -742,3 +742,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `70f4e5fb1a` | ngiye | nghee-yeh | example for ng: I'm going |  |
 | `c8999f284e` | inkoko | een-ko-ko | example for nk: chicken |  |
 | `e1313f0a1b` | impene | eem-peh-neh | name of mp (letter) |  |
+
+## Short texts
+
+| File name | Kirundi | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d8e6836dee` | harugurutse | ha-roo-goo-roo-tseh | Signs in town: Open |  |
+| `5cda48b3d3` | harugaye uyu musi | ha-roo-ga-yeh oo-yoo moo-see | Signs in town: Closed today |  |
+| `cdb62981cd` | aho gusohokera | a-ho goo-so-ho-keh-ra | Signs in town: Exit |  |
+| `2645fbc33c` | akazu ka surwumwe | a-ka-zoo ka soo-rwoo-mweh | Signs in town: Toilet |  |
+| `1865befc54` | iduka ry'imiti | ee-doo-ka ryee-mee-tee | Signs in town: Pharmacy |  |
+| `2e0be18cb2` | amahoro! nitwa Ana. | a-ma-ho-ro! nee-twa a-na. | Ana introduces herself: Hello! My name is Ana. |  |
+| `bb27ef1379` | ntuye i Bujumbura. | ntoo-yeh ee boo-joom-boo-ra. | Ana introduces herself: I live in Bujumbura. |  |
+| `7c8e09d2c3` | mfise imyaka mirongwitatu, kandi ndi umwigisha. | mfee-seh ee-mya-ka mee-ron-gwee-ta-too, kan-dee ndee oo-mwee-ghee-sha. | Ana introduces herself: I'm thirty, and I'm a teacher. |  |
+| `d0a269db57` | ndubatse, kandi mfise abana babiri. | ndoo-ba-tseh, kan-dee mfee-seh a-ba-na ba-bee-ree. | Ana introduces herself: I'm married and I have two children. |  |
+| `d5473e0f76` | ndakunda umuziki. | nda-koon-da oo-moo-zee-kee. | Ana introduces herself: I like music. |  |
+| `f4a0a86a40` | genda ku isoko, ndakwinginze. | ghen-da koo ee-so-ko, nda-kween-gheen-zeh. | A shopping list: Please go to the market. |  |
+| `913245bbec` | dukeneye umukate, amata n'amagi. | doo-keh-neh-yeh oo-moo-ka-teh, a-ma-ta na-ma-ghee. | A shopping list: We need bread, milk and eggs. |  |
+| `d0df935967` | n'ikilo c'amatomati. | nee-kee-lo cha-ma-to-ma-tee. | A shopping list: And a kilo of tomatoes. |  |
+| `9362fe780b` | ntugure ifi: irahenze cane. | ntoo-goo-reh ee-fee: ee-ra-hen-zeh cha-neh. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c0921236b5` | urakoze! turabonana ku mugoroba. | oo-ra-ko-zeh! too-ra-bo-na-na koo moo-go-ro-ba. | A shopping list: Thank you! See you this evening. |  |
+| `02c0f4bbc8` | amahoro! ubu ndi i Gitega. | a-ma-ho-ro! oo-boo ndee ee ghee-teh-ga. | A message from Gitega: Hi! I'm in Gitega now. |  |
+| `ebaec9fb2d` | ni ubwa mbere ndi hano, kandi ni heza cane. | nee oo-bwa mbeh-reh ndee ha-no, kan-dee nee heh-za cha-neh. | A message from Gitega: This is my first time here, and it's very beautiful. |  |
+| `0d3fc66773` | ejo nagiye mu iratiro. | eh-jo na-ghee-yeh moo ee-ra-tee-ro. | A message from Gitega: Yesterday I went to the museum. |  |
+| `179bde3d73` | ibifungurwa biraryoshe cane, kandi ntibihenze. | ee-bee-foon-goo-rwa bee-ra-ryo-sheh cha-neh, kan-dee ntee-bee-hen-zeh. | A message from Gitega: The food is very good, and it's not expensive. |  |
+| `fba1f91bf8` | ejo imvura izogwa, rero nzoguma ku ihoteri. | eh-jo eem-voo-ra ee-zo-gwa, reh-ro nzo-goo-ma koo ee-ho-teh-ree. | A message from Gitega: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `23cea32fed` | ndagukumbuye! | nda-goo-koom-boo-yeh! | A message from Gitega: I miss you! |  |
+| `054bb305b5` | amahoro, mwana wanje! umeze gute uyu musi? | a-ma-ho-ro, mwa-na wan-jeh! oo-meh-zeh goo-teh oo-yoo moo-see? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `8d366afc8c` | mama avuga ko urwaye inyonko. | ma-ma a-voo-ga ko oo-rwa-yeh ee-nyon-ko. | A message from Grandma: Your mum says you have a fever. |  |
+| `7ecd87428c` | nywa icayi, kandi uryame cane. | nywa ee-cha-yee, kan-dee oo-rya-meh cha-neh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `b7bfd59ffd` | ntuje ku kazi ejo. | ntoo-jeh koo ka-zee eh-jo. | A message from Grandma: Don't go to work tomorrow. |  |
+| `e1a1e28a60` | ndagusengera. | nda-goo-sen-gheh-ra. | A message from Grandma: I'm praying for you. |  |
+| `ef373b62b0` | ukire vuba! Imana iguhezagire! | oo-kee-reh voo-ba! ee-ma-na ee-goo-heh-za-ghee-reh! | A message from Grandma: Get well soon. God bless you! |  |
+| `f958d3a04a` | umusi umwe, Keza yagiye ku isoko. | oo-moo-see oo-mweh, keh-za ya-ghee-yeh koo ee-so-ko. | The lost wallet: One day Keza went to the market. |  |
+| `e9dd889566` | bukwi na bukwi yavuze ati: "agasakoshi kanje kari he?" | boo-kwee na boo-kwee ya-voo-zeh a-tee: "a-ga-sa-ko-shee kan-jeh ka-ree heh?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `14e60084e2` | yari afise ubwoba bwinshi. | ya-ree a-fee-seh oo-bwo-ba bween-shee. | The lost wallet: She was very worried. |  |
+| `747490ed52` | umugabo yavuze ati: "aka ni agasakoshi kawe?" | oo-moo-ga-bo ya-voo-zeh a-tee: "a-ka nee a-ga-sa-ko-shee ka-weh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `ba23feebb2` | "ego! urakoze!" Keza yavuze. | "eh-go! oo-ra-ko-zeh!" keh-za ya-voo-zeh. | The lost wallet: “Yes! Thank you!” said Keza. |  |
+| `08e6f00234` | mu nyuma yari anezerewe. "Imana ishimwe!" | moo nyoo-ma ya-ree a-neh-zeh-reh-weh. "ee-ma-na ee-shee-mweh!" | The lost wallet: In the end she was happy. “Thank God!” |  |
